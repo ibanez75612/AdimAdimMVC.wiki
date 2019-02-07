@@ -22,7 +22,7 @@ Listeler görüldüğü gibi belirlediğiniz değişkene göre o tip’de (Objec
 
 
 ### String Bir Listeye Nasıl Eleman Ekleriz ?
-Add() Metodu Kullanarak içerisine alacağı türden objeyi veririz 
+"Add()" Metodu Kullanarak içerisine alacağı türden objeyi veririz 
 
 ![Eleman Eklemek](https://i.ibb.co/7t3zYm0/2.jpg)
 
@@ -39,9 +39,79 @@ Guid sytanxı ters biraz şeklinde yazılır
 
 **Kısa Açıklaması**:
 İlk olarak değişkeni tanımladım (İnstance Aldım).
-For ile 10 kere döndüm ve listeme Add() diye Guid() ile ekleme yaptım
+For ile 10 kere döndüm ve listeme Add() diye Guid() ile ekleme yaptım.
 
 
 ![ekran görüntüsü](https://i.ibb.co/vYx0JGq/4.jpg)
 
 
+***
+
+## Örnek2: İnteger Tipinde Bir Liste Oluşturunuz ve Oluşturduğunuz Eleman Listesinin Elemanlarını Ekranda Gösterin ve Eleman Sayısını Bulunuz. Ve Rastgele Gelen Sayıları  Toplayınız 
+
+**Burada "Count()"  ve  "Sum()" Metodunu Kullanacağız.**
+**Sql Bilen Arkadaşlar Buraları Çok İyi Anlayacaktır.
+Bilmiyor İsenizde Sql Mantığını Kavramış Olacaksınız**
+Görüldüğü Şekilde 
+* İnteger türünde list oluşturdum random sayı üretmek için bir değişken tanımladım
+* Foreach ile dönüp sayıları ekrana yazdırdım daha sonrada 
+* Listenin adı ve Count yazıp sayısını aldım 
+* Burada "Lambda"'yı Göreceğiz sakın korkmayın objeleri tek tek döndüre döndüre yazmak yeri lambda bu yöntem ile içerisinde dönerek sayıları toplayacak ve sayılar toplanıp sonuç yazılacak
+**Lambdayı Bir Çok Yerde Kullanmış Olacağız**
+![Count Sum Kullanımı](https://i.ibb.co/RCzfHZt/5.jpg)
+
+## Ekran Çıktısı
+![ekran çıktısı](https://i.ibb.co/GWfj9yH/6.jpg)
+
+
+***
+
+## Örnek3: String tipinde bir list oluşturun ve içerisine guid kullanarak random karakterler ekleyin Ve random karakterler arasında içerisinde “A” geçen karakterleri bulunuz.
+
+
+Bu Senaryoda <b> "Where()" </b> ,  <b> "Contains"'i </b> ve <b>  "ToList()" </b>'i Öğreneceğiz 
+Where genelde Sql'de kullanılır ve yazdığınız filtreleme işlemine göre size data getirir
+Burada da aynı işi yapacak
+Contains ise Sql'de Like ile Aynı işi yapar içinde geçenleri arar
+
+![](https://i.ibb.co/827SdDK/7.jpg)
+
+##  Ekran Çıktısı
+
+![Contanis örneği](https://i.ibb.co/nsFqBKc/8.jpg)
+
+***
+
+## Örnek Bir String Koleksiyonuna 50 adet eleman ekleyiniz  ve bu eleman listelerinde sadece 30 tanesi ekranda gösteriniz  ve ilk 20 elemanı atlayınız.
+
+Burada Kullanacağımız Metodlar
+<b>"Skip()" </b> ve <b> "Take()" </b> 
+Skip Atlama işine yarar Skip(20) Yazarsak ilk 20 Elemanı Atlar
+Take kaç tane eleman alacağı söylenirse o kadar elemanı getirir. Take(30) dersek 30 eleman gelir.
+## Kod
+![take ve skip örneği](https://i.ibb.co/pdNwNRZ/9.jpg)
+<b> not '#endregion' kısmına takılmayınız o kodları gizlerken kullandığım şey onu görmezden gelin kendi denemelerinizde yazmayınız </b>
+
+## Ekran Çıktısı
+
+![](https://i.ibb.co/rsGwh0j/10.jpg)
+
+
+***
+
+
+## Örnek:Bir adet String Liste Oluşturup İçersine 2 adet eleman ekleyin ve elemanların içerisinde Tht Geçiyormu Diye Arayın eğer geçiyorsa ekrana Tht Geçiyor yazsın geçmiyorsa Tht geçmiyor yazsın
+
+Kullanacağımız Metod "Any()"
+Any Where ile sorgu yapıldıktan sonra eğer bir kayıt döndürüyorsa true yada false döndürür kayıt dönüyorsa  "true" dönmüyorsa "false" döndürür
+ 
+<b>Ayrıca liste oluştururken İnstande parantezinden sonra kırlangıç parantezi {} ile virgül virgül giderek de eleman ekleyebiliriz. </b>
+örnek <b> {“Tht”,”ibanez75612”} </b>
+
+## Kod
+
+![Any kullanımı](https://i.ibb.co/C7qv1Vk/11.jpg)
+
+## Ekran Çıktısı
+
+![sonuç](https://i.ibb.co/4P1q8yv/12.jpg)
