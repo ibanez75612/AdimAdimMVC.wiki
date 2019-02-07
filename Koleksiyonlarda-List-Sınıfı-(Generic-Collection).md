@@ -32,16 +32,17 @@ Listeler görüldüğü gibi belirlediğiniz değişkene göre o tip’de (Objec
 ## Örnek1: Bir string List oluşturun ve o List'e 10 adet random karakterler ekleyin ve onları listeleyin
 <p>Burada Guid Kullanacağız Guid default olarak 30 karakterli random sayı rakam oluşturur ve Microsoft aynı makina'da o kodu bir daha oluşturmaz garantisi vermektedir. </p> </br>
 Guid sytanxı ters biraz şeklinde yazılır
+
  Guid.NewGuid().ToString() şeklide   </br>
  
-
+Kod:
 ![Random Nesne Ekleme](https://i.ibb.co/T15wJKx/3.jpg)
 
 **Kısa Açıklaması**:
 İlk olarak değişkeni tanımladım (İnstance Aldım).
 For ile 10 kere döndüm ve listeme Add() diye Guid() ile ekleme yaptım.
 
-
+## Ekran Çıktısı
 ![ekran görüntüsü](https://i.ibb.co/vYx0JGq/4.jpg)
 
 
@@ -58,6 +59,7 @@ Görüldüğü Şekilde
 * Listenin adı ve Count yazıp sayısını aldım 
 * Burada "Lambda"'yı Göreceğiz sakın korkmayın objeleri tek tek döndüre döndüre yazmak yeri lambda bu yöntem ile içerisinde dönerek sayıları toplayacak ve sayılar toplanıp sonuç yazılacak
 **Lambdayı Bir Çok Yerde Kullanmış Olacağız**
+## Kod
 ![Count Sum Kullanımı](https://i.ibb.co/RCzfHZt/5.jpg)
 
 ## Ekran Çıktısı
@@ -74,6 +76,7 @@ Where genelde Sql'de kullanılır ve yazdığınız filtreleme işlemine göre s
 Burada da aynı işi yapacak
 Contains ise Sql'de Like ile Aynı işi yapar içinde geçenleri arar
 
+## Kod
 ![](https://i.ibb.co/827SdDK/7.jpg)
 
 ##  Ekran Çıktısı
@@ -82,7 +85,7 @@ Contains ise Sql'de Like ile Aynı işi yapar içinde geçenleri arar
 
 ***
 
-## Örnek Bir String Koleksiyonuna 50 adet eleman ekleyiniz  ve bu eleman listelerinde sadece 30 tanesi ekranda gösteriniz  ve ilk 20 elemanı atlayınız.
+## Örnek4: Bir String Koleksiyonuna 50 adet eleman ekleyiniz  ve bu eleman listelerinde sadece 30 tanesi ekranda gösteriniz  ve ilk 20 elemanı atlayınız.
 
 Burada Kullanacağımız Metodlar
 <b>"Skip()" </b> ve <b> "Take()" </b> 
@@ -100,7 +103,7 @@ Take kaç tane eleman alacağı söylenirse o kadar elemanı getirir. Take(30) d
 ***
 
 
-## Örnek:Bir adet String Liste Oluşturup İçersine 2 adet eleman ekleyin ve elemanların içerisinde Tht Geçiyormu Diye Arayın eğer geçiyorsa ekrana Tht Geçiyor yazsın geçmiyorsa Tht geçmiyor yazsın
+## Örnek5:Bir adet String Liste Oluşturup İçersine 2 adet eleman ekleyin ve elemanların içerisinde Tht Geçiyormu Diye Arayın eğer geçiyorsa ekrana Tht Geçiyor yazsın geçmiyorsa Tht geçmiyor yazsın
 
 Kullanacağımız Metod "Any()"
 Any Where ile sorgu yapıldıktan sonra eğer bir kayıt döndürüyorsa true yada false döndürür kayıt dönüyorsa  "true" dönmüyorsa "false" döndürür
@@ -115,3 +118,15 @@ Any Where ile sorgu yapıldıktan sonra eğer bir kayıt döndürüyorsa true ya
 ## Ekran Çıktısı
 
 ![sonuç](https://i.ibb.co/4P1q8yv/12.jpg)
+
+
+##Örnek6: Şimdiki ise string bir Liste'ye 3 adet eleman ekleyiniz ve onları foreach ile dönmeden tek tek gösteriniz
+ 
+<b>Listemizi oluşturduk instance sırasında eleman ekledik daha sonra dizilerdeki gibi elemanı çağırdık </b>
+## Kod
+![](https://i.ibb.co/k2kLjpn/18.jpg)
+
+## Ekran Çıktısı 
+
+![ekran çıktısı](https://i.ibb.co/0qm6X4T/19.jpg)
+
