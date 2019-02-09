@@ -169,11 +169,36 @@ Burada <b>Select</b>'den sonra sadece kolon adını yazıp <b>From </b>tablo ad�
 
 Burada <b>Select</b>'den sonra virgül virgül  yazacağımız kolonu ekliyoruz ve <b>From</b> hep aynı tablo adını istiyor.
 
-### Şimdi Filtreleme Örneklerine Geçeceğimiz İçin Tabloma Biraz Veri Ekliyorum Karışık Bir Şekilde 
+### Şimdi Filtreleme Örneklerine Geçeceğimiz İçin Tabloma Biraz Veri Ekliyorum Rastegele Bir Şekilde 
 
 ![](https://i.ibb.co/t2XMbJc/14.jpg)
 
+### Örnek AppUser Tablosunda Aktif Olan Üyeleri Getiren Bir Sorgu Yazınız
 
+Burada <b>Where</b> kullanacağız <b>Where</b> datayı koşullara göre <b>filtrelemeye</b> yarar bir nevi if'e benziyor diyebiliriz
+## Kod Ve Ekran Çıktısı
 
+<b>Where</b> ile <b>IsActive</b> Kolonu = 1 ise yani C# 'a göre <b>true</b>  olan kolonları getir demek istedik.
+
+Gördüğünüz gibi kayıt sayısı düştü pasif olan üyeler listelenmedi.
+
+![](https://i.ibb.co/n8jVzpN/15.jpg)
+
+### Örnek AppUser Tablosunda  UserId si 1  İle 3 Arasında Olan Üyeleri Getiren Bir Sorgu Yazınız.
+
+<b>C# daki</b> <b> && </b>Operatörü Sql'de <b> And </b> Olarak Yazılır
+## Kod Ve Ekran Çıktısı
+
+Sql'de Birden fazla koşul var ise and operatörü kullanılır C# da olsa && kullanırdık ama burada <b> And </b> ile kullanmalıyız.
+
+![](https://i.ibb.co/pvBqhQN/16.jpg)
+
+### Örnek AppUser Tablosunda Kaç Adet Kayıt Vardır ? Bunu Listeleyiniz
+
+Burada <b>Count</b>'u kullanacağız <b>Count</b> <b>Sayma</b> İşlemi Yapar.
+
+## Kod Ve Ekran Çıktısı
+
+![](https://i.ibb.co/hMJn3fz/17.jpg)
 
 
