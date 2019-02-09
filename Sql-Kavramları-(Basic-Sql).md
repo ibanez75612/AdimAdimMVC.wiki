@@ -1,0 +1,179 @@
+### Adım Adım Mvc Serihi Hakkında 
+Bu Bölümümüzde Öncelikle Asp.Net Mvc’ye geçmeden önce T-Sql Ve Database Kavramından Biraz Bahsedeceğim Burada ne çok ileri nede çok basic şeyler göreceğiz internette bir çok eğitim var ben genel olarak bizim işime yarayan şeyleri yazacağım çok detay arıyorsanız veya anlamadıysanız konu başlığı ile google'da ararsanız milyonlarca örnekler var ben sadece fikrinizin olmasını istediğimden seriye bu konuyu da eklemiş oldum.
+
+### Sql Nedir ?
+
+SQL, verileri yönetmek ve tasarlamak için kullanılan bir veritabanı yönetim sistemidir. SQL, kendisi bir programlama dili olmamasına rağmen birçok kişi tarafından programlama dili olarak bilinir. SQL herhangi bir veri tabanı ortamında kullanılan bir alt dildir. SQL ile yalnızca veri tabanı üzerinde işlem yapılabilir. 
+
+### Veri Nedir ?
+Bilgisayara girilen, bilgisayar tarafından saklanabilen ve işlenebilen her şeye veri denir
+Veri saklamak ve duruma göre o verileri filtreli ve organize etmek için Sql'i kullanırız.
+
+### Konularda Bilmemiz Gereken Ana Başlıklar
+
+1. <b> Database(Veritabanı) Oluşturma (Create Database)</b>
+1. <b> Tablo Oluşturma Ve Kolon Ekleme İşlemleri (Insert Update AlterTable)</b>
+1. <b> Temel Silme Komutları (Drop)</b>
+1. <b> Select Sorguları (Sum,Avg,Count,Like) </b>
+1. <b>  Foreign Key Kullanımı (Tablo Birleştirme)</b>
+1. <b> Recursive Yapısı </b>
+1. <b>  Join’li Select Sorguları </b>
+
+
+***
+
+### Öncelikle Database Nedir Ve Mantığı Nedir ?
+* Database sizin bilgisayar veya sunucunuz da sınırsız oluşturabileceğiniz bir veri deposu diyebiliriz.
+* Databaseler <b>tablolar</b> ile çalışır ilk oluşturduğunuzda boş bir yapı olur ve hiç tablo oluşmaz daha sonrasında sizin belirlediğiniz düzene göre <b>tablolar</b> oluşturursunuz.
+* Her proje için ayrı ayrı database açmalıyız her şeyi tek bir database de yönetemeyiz.Sebebi tablo isimleri çakışabilir daha eksik gidebilir  tablo isimleri kafanızı karıştırır vs  o yüzden her projenizde  yeni bir database açıp temiz şekilde tablo oluşturunuz.
+
+***
+### Buradan sonra örnekler ile  devam edeceğim
+
+***
+
+## Database Nasıl Oluşturulur ?
+Sql Temel olarak ingilizce kelimelerden oluşur ingilizceniz temel seviyede ise pek zorlanacağınızı düşünmüyorum.
+
+Sql Management studio'yu açtıktan sonra serverimize bağlıyoruz daha sonra üst menüden <b> New Query'e  </b> tıklıyoruz.
+
+
+ ![](https://i.ibb.co/84kYVdW/2.jpg)
+
+`Create Database [DatabaseAdı]` dedikten sonra 
+
+Alt kısımda  <b>Use</b> ile hangi database i kullanacağımızı soruyor bizde
+
+Bizde SqlDers adlı Database'i kullanacağım  diyerek Use yazıyoruz
+
+
+Eğer Use yapmadan devam ederseniz yaptıgınız hiç bir değişiklik sizin db'e kayıt olmaz 
+
+![](https://i.ibb.co/QCLR8TT/1.png)
+
+Şimdi bu kodları server'a işleyelim bakalım. 
+
+<b> Burada iki farklı  yöntem var </b>
+* Execute Butonu
+* F5 Tuşu
+
+Peki Execute butonu nerde derseniz ?
+
+![](https://i.ibb.co/frxr5d3/3.jpg)
+
+Şimdi bu oluşturduğumuz tabloyu server'a işleyelim edelim.
+
+![](https://i.ibb.co/Pj3vSsw/4.jpg)
+
+Gördüğünüz gibi  <b>"Commands completed successfully."</b> yazısı çıkıyorsa işlem tamamlanmıştır.
+
+
+
+## Database'i Nerede Görebilirim ?
+Database sol menüde <b>Databases</b> klasörü görünümlü tree'nin içindedir + ye basarak tüm databaseleriniz görebilirsiniz.
+
+
+ ![](https://i.ibb.co/zRBb6vG/6.jpg)
+
+
+#Burada küçük bir hatırlatma
+Her derleme sırasında <b>F5</b>'e veya <b>Execute</b> direk basarsanız hata verecektir.
+O yüzden kodun üzerini mouse ile seçip işlemimizi yapıyoruz.
+
+Örnek:
+
+![](https://i.ibb.co/Z6tnyz0/7.jpg)
+
+
+***
+
+# Tablo  Nasıl Oluştururuz ?
+## Tablo Syntaxı
+
+`Create Table Tablo İsmi (KolonAdı1 [Değişken] [İlk kolon Benzersiz Olmalı],Kolon2 [Değişken] )`   Şeklinde Oluşturulur.
+
+Burada Değişken Olarak <b> string'in <b> karşılığı Nvarchar(Karakter Sayısı) Kullanıyoruz.
+
+Sql'de string diye bir şey yoktur ama nvarchar onla aynı işi görür.
+
+Sonrasında Değişkenler C# da ki gibi başta değil burada ilk olarak değişken adları başa yazılır.
+
+![](https://i.ibb.co/zGZZWkx/8.jpg)
+
+bu örnek ile basit sade bir tablo oluşturmuş oldum ve maouse ile sadece derleyeceğim yeri seçmiş oldum
+
+<h5> Yukarıdaki Örneği tam anlamadıysanız ki muhtemelen anlamamış olabilirsiniz konu biraz Mvc'ye dayalı olacağından buraları <b>Lite</b> olarak geçeceğim burada yaptığınız örnekler sizi daha da değiştirecektir. Youtube ve ya Googledan 'Mssql tablo oluşturma yazarak örnekler arayabilirsiniz.' </h5>
+  
+ Burada birazcık ileri sıçramayı düşünüyorum çünkü çok fazla detaya girdim burada bize gerekli olan şeyler her zaman ilk kolonların <b>Benzersiz</b> olması gerekmekte bu <b>Entityframework</b> açısından çok önemli o yüzden ilk kolon her zaman <b> Primary key ve Identity</b> almalı.
+
+Kolon Sayısını Her Seferinde Otomatik Arttırmak İçin  <b>Identity</b> kullanmalıyız.
+
+## Identity Nedir Ne İşe Yarar ? 
+Burada Şöyle Bir mantık var İlk Kolon Genel Olarak Id ‘ismi alır ve Birincil Kolondur ve Id veri ekledikte her seferinde artar 1 den başlayıp 2 -3-4 şeklinde gidebilir istersek 2 şer 2 şer arttırabilirsiniz bir çok seçenek var burada bunu Identity İle Yaparız
+
+## Primary Key Nedir Ne İşe Yarar ? 
+Benzersiz Yapı Oluşturma <b> Primary Key </b>
+Mesela kayıtlar 1-2-3-4 diye giderken bir anda 4—5—6-4 şeklinde gitmemeli benzersiz olmalı o yüzden primary key ekleyerek o kolon sadeleştiriyoruz. Olan bir id bir daha tekrar edemiyor.
+
+## Tablo Oluşturmada Örnek Senaryo
+ <h3> Tablo Oluştururken Öncelikle Yapacağımız Senaryoyu Düşünüyoruz 
+Şuanki Senaryomda Kullanıcı Hesapları Tutabileceğim Bir AppUser Tablosuna İhtiyaç Var 
+Ve Ben Burada Istediğim Zaman  Kullanıcıyı Aktif Veya Pasif Olarak Sınırlayabileceğim Bir Tablo İstiyorum </h3>
+
+Öncelikle Sqlde <b>Bool</b> değişkeni yoktur onun yerine <b>Bit</b> vardır o da <b>True</b> ve <b>False</b> değilde <b>1  </b> veya <b>0</b> döndürür. <b> bunu bilelim!</b>
+
+## Kod
+ ![](https://i.ibb.co/kHmNMQr/9.jpg)
+
+***
+
+### Veri Ekleme İşlemleri (Insert Into)
+Şimdiki Senaryoda Yukarı Oluşturduğumuz Tabloya Veri Ekleyelim
+
+<b>Insert İnto</b> İle Sqlde Veri Girişi Yapabiliriz Bize İlk Olarak Girilecek Kolonların İsimlerini İster Daha Sonra İse <b>Value</b> den Sonra Kaydedilecek Verilerin Format'ını Girmemizi İster.
+
+## Örnek Syntax
+`insert into [TabloAdı] (EklenecekKolon1,EklenecekKolon2,EklenecekKolon3) values (EklenecekKolon1değeri,EklenecekKolon2değeri,EklenecekKolon3değeri)`
+
+Resimde gördüğünüz gibi İnsert into cümleciği tablo ismi kolonlar  ve values ile 2. Parantezde veriler girilir ve tek tırnak ile string'lere değer verilir virgül ile diğer alana geçilir.
+
+Tablomuza ekleme yaptık ilk olarak insert into ekledik daha sonra hangi kolonlara ekleme yapacaksak onları virgül,virgül  şeklinde yazdık daha sonra values ile elimizde tek tırnak ile degerleri verdik en son kolon isactive mevzusu olduğundan oraya 1 yazdım yani aktif üye eklemiş oldum.
+
+![](https://i.ibb.co/NSPgSrZ/10.jpg)
+
+***
+
+
+## Select İşlemleri 
+
+Verileri çağırmak için Sql'de <b> Select sorguları</b> kullanılır <b>Select</b>  tablodan belirlediğiniz koşul varsa koşula göre yoksa tüm veriyi getirir ve listeler 
+
+### Örnek Şimdi Tüm Eklediğimiz Veriyi Tabloda Görelim
+
+## Kod
+![](https://i.ibb.co/rxG1Y6d/11.jpg)
+
+Burada <b>Select</b> veri getirmek için kullanılır <b>*</b> ise tüm kolonları getir anlamını içermektedir
+
+<b>From</b> ise tablo adını temsil eder.
+
+### Örnek Tablodaki Tüm Kolonları Değilde Sadece UserName Kolonunu Getiriniz.
+
+![](https://i.ibb.co/6rZ1w36/12.jpg)
+
+Burada <b>Select</b>'den sonra sadece kolon adını yazıp <b>From </b>tablo adı şeklinde kullanmış olduk
+
+### Örnek Şimdi Bir de Sadece Kullanıcı Adı ve Şifre kolonlarını Getirelim
+
+![](https://i.ibb.co/f4LH3zQ/13.jpg)
+
+Burada <b>Select</b>'den sonra virgül virgül  yazacağımız kolonu ekliyoruz ve <b>From</b> hep aynı tablo adını istiyor.
+
+### Şimdi Filtreleme Örneklerine Geçeceğimiz İçin Tabloma Biraz Veri Ekliyorum Karışık Bir Şekilde 
+
+![](https://i.ibb.co/t2XMbJc/14.jpg)
+
+
+
+
+
