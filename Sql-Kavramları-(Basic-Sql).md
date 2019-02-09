@@ -199,6 +199,85 @@ Burada <b>Count</b>'u kullanacağız <b>Count</b> <b>Sayma</b> İşlemi Yapar.
 
 ## Kod Ve Ekran Çıktısı
 
+<b>Counttaki Yıldız Tüm Kolonları Sayması Anlamına Gelmektedir.</b>
+
 ![](https://i.ibb.co/hMJn3fz/17.jpg)
+
+### Örnek AppUser Tablosunda Kaç Adet Kayıt Vardır Bulunuz Ayrıca Kolon İsimini Kolon Adı Olarak Değiştiriniz.
+
+bir üstteki örnektede aynı işlemi yapmıştık ancak kolon adı <b>(No colmn name)</b> olarak gelmişti.
+
+<b>As</b> kullanarak kolon ismini değiştireceğiz. As Sql'de gelen kayıtlardaki kolonların ismini değiştirmeye yarar.
+
+## Kod Ve Ekran Çıktısı
+
+![](https://i.ibb.co/hXd8Tbv/18.jpg)
+
+
+## Alter Table Konusu (Tabloya güncelleme)
+
+Alter Table tablolar hazırlandıktan sonra veri girilmiş bir tablonuz var ve yeni bir kolon eklemeniz gerekiyor ise bu durumda Alter Table kullanarak işinizi çözebilirsiniz.
+
+### Alter Table Syntaxı
+
+`Alter table [Tablo Adı ] Add  [Kolon Adı ]Değişken`
+
+## Kod Ve Ekran Çıktısı
+
+Kolonumuza Age adlı bir kolon ekledim ve bu kolon yeni bir <b>Select </b> sorgusu attığımda gelmiş oldu.
+
+![](https://i.ibb.co/n6qBCSn/19.jpg)
+
+
+## Update  Konusu
+
+<b>Update</b> Sql'de tablo ya yazılan olan verinin üzerine yazarak eksi veri ile yeni veriyi değiştirir ve güncelleme işlem yapmış olur.
+
+## Update Syntaxı
+
+`Update [Tablo Adı]  Set [Değişecek Değer]   Where [Koşul] `
+
+### Örnek Gördüğünüz gibi bu seferde yaş alanı boş kaldı boş olan alanları şimdi tüm yaş alanlarını 20'ye Güncelleyelim
+
+
+## Kod Ve Ekran Çıktısı
+
+Buradaki  <b> Where ISNull</b> kolonundaki <b>Age</b> kolonu boş ise koşulu anlamına gelir
+
+Not <b> Update yaparken koşul(Where) olmak zorunda değildir </b>
+
+Gördüğünüz Sorgunun Dönüşünde Tüm Kayıtların Age Kolonu 20 Oldu.
+
+
+![](https://i.ibb.co/gJFQfkj/20.jpg)
+
+
+## Örnek AppUser Tablosundaki Kişilerin Yaşların <b>Toplamını</b> Getiren Sorgumuzu Yazalım
+
+Burada <b>Sum </b> Kullanıyoruz Sum  Kolondaki sayısal Değerlerin Toplamını Yapar.
+
+Not * koysaydım oraya çalışmazdı çünkü her tabloda sayısal bir değer yok
+
+## Kod Ve Ekran Çıktısı
+
+Tüm kişilerin yaş toplamı 140 çıkmış <b>As</b> ile de kolon adını değiştirmiş olduk.
+
+![](https://i.ibb.co/GWWFzh6/21.jpg)
+
+
+## Örnek  AppUser Tablosundaki Kişilerin Yaşlarının Ortalamasını Alan Sorgumuzu Yazalım
+
+Bu sorguda <b>Avg </b>kullanacağız <b> Avg Sum </b> ile aynı mantıkta çalışır.
+
+## Kod Ve Ekran Çıktısı
+
+<b> Sum </b>  ile aynı mantıkta çalışır işlevi farklıdır Ortalama almak için kullanılır
+
+![](https://i.ibb.co/9snJZ95/23.jpg)
+
+
+
+
+
 
 
