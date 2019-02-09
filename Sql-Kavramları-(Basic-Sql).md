@@ -13,12 +13,11 @@ Veri saklamak ve duruma göre o verileri filtreli ve organize etmek için Sql'i 
 
 1. <b> Database(Veritabanı) Oluşturma (Create Database)</b>
 1. <b> Tablo Oluşturma Ve Kolon Ekleme İşlemleri (Insert Update AlterTable)</b>
-1. <b> Temel Silme Komutları (Drop)</b>
 1. <b> Select Sorguları (Sum,Avg,Count,Like) </b>
 1. <b>  Foreign Key Kullanımı (Tablo Birleştirme)</b>
-1. <b> Recursive Yapısı </b>
+1. <b> Foreign Key Kullanımı</b>
 1. <b>  Join’li Select Sorguları </b>
-
+1. <b> Temel Silme Komutları (Drop)</b>
 
 ***
 
@@ -316,10 +315,71 @@ Yukarıda </b>Entityframework<b> ile ilgili anlattım ancak  Sql'de  <b>Referenc
 
 
 
+## City Ve County Tablolarına Veri Ekledik
+
+![](https://i.ibb.co/qkxDhn1/27.jpg)
+
+* Tablolarımıza   <b>City</b> ve </b>County</b> tablolarına dataları ekleyelim
+ *İlk olarak </b>City </b>tablosuna eklemeler yaptım 3 adet Şehir ekledim 
+* Sonrasında County tablolarına <b>CityId</b> lerine göre 1,2,3 diyerek ilçeler ekledim
+
+## Join Konusu (Bağlantılı Tablolardan Veri Çekme)
+
+<b>Join</b> aslında bir <b>Select</b> sorgusudur  tek farkı birden fazla bir birine bağlı tablolardaki  verileri 1 kerede getirip istenilen düzene göre gösterebilir hesaplamalar yaptırabilir. Normal bir <b>Select</b> sorgusu kadar özgürsünüz.
+
+## Join Sytaxı
+
+`SELECT GösterilenKolon`
+`FROM TabloAdı1 JOIN TabloAdı2 `
+`ON TabloAdı1.KolonAdı = TabloAdı2.KolonAdı;`
 
 
+## Şimdi Örnekten Gittiğim İçin City Ve County Tablolarını Getirelim
+
+## Kod Ve Ekran Çıktısı
+
+Gördüğünüz gibi 2 tabloda geldi biz burada 2 tabloyu ayrı ayrı getirdik bu şekilde hiç bir işimize yaramayacak ve CityId 1 yazıyor onu CityName olarak değiştirmeliyiz.
+
+Biz direk <b>Join</b> İle Şehir ve İlçe adını getiren bir sorgu yazalım.
+
+![](https://i.ibb.co/pRj2NYv/28.jpg)
 
 
+#Örnek Join Kullanarak City Ve County Tablolarını Birleştiriniz CityName ve CountyName Kolonlarını Getirerek Listeleyiniz
 
 
+## Kod Ve Ekran Çıktısı
 
+Burada Formdan Sonra As kullandık çünkü as ile tablo ismini kısalttık çok uzun isimli tablonuz olursa ileride sürekli aynı tablo ismini yazıp . . gitmek zor oluyor bu yöntemi çok kısa isimli tablolarda bile alışkanlıktan dolayı kullanırız.
+
+<b>On</b> ile İdleri Eşleşen kayıtları belirledik bir nevi <b>Where</b> deki bu  buna eşitse mantığı ile aynı çalışır.
+
+<b>Join</b> ile <b>City</b> tablosuna gittik ve <b> on</b> ile eşleşen <b>Id</b>leri bağladık <b>County</b> tablosunda olan <b>CityId</b> ile <b>City</b> tablosundaki <b>CityId</b>'sini bağlamış olduk. Ve <b>City</b> tablosundan<b>CityName</b>'i ve <b>County</b> tablosundan <b>CountyName</b>'i  çağırmış olduk.
+
+![](https://i.ibb.co/jRC3vwX/29.jpg)
+
+
+## Son Olarak Delete Konusu
+
+Sqlde genel olarak her delete mevzusunda genel olarak <b>Drop</b> Terimi Kullanılır
+
+Örnek Database Silmek  <b>Drop Database [Databaseİsmi] </b>
+
+Örnek Tablo Silmek <b>Drop Table [Tabloİsmi] </b>
+
+ 
+## Tablodan Bir Kolon Silmek
+
+Genel olarak Sql'de hiç bir tablo silinmez onun yerine  <b>IsActive</b> Kolonu Pasif'e düşer çünkü her data kıymetlidir ve önemlidir. Biz bir de tablo birleştirme vs şeyler yaptığımız için hiç bir şekilde kolon silmemeliyiz. Silersek bir çok sorun ile karşılabiliriz idler eşleşmez vs vs projeniz kullanılamaz bir hale gelebilir.
+
+
+### Delete From Syntaxı
+`Delete From [Tablo İsmi] where KolonID=[SilinecekIdNumarası]`
+
+##Kod
+
+![](https://i.ibb.co/C999ngc/30.jpg)
+
+
+ 
+Buraya Kadar Okuduğunuz İçin Teşekkürler Herhangi Bir Soruda İletişime Geçebilirsiniz.
