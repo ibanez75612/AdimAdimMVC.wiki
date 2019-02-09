@@ -276,6 +276,48 @@ Bu sorguda <b>Avg </b>kullanacağız <b> Avg Sum </b> ile aynı mantıkta çalı
 ![](https://i.ibb.co/9snJZ95/23.jpg)
 
 
+## Foreign Key Konusu (Tablo Birleştirme)
+
+Sql'de bazı veriler tek bir tablodan oluşmaz ve 1 veri  N sayıda tablolar ile bir birine bağlı olabilir
+
+Foreign key tabloları bağlamak için kullanılır.
+
+Öğrenme sebebimiz Mvc'ye başladığımızda EntityFramework'ün nimetlerinde yararlanmak için.
+
+### Örnek Senaryo
+Bir adet şehir ve bir adet ilçe tablosu düşünün istenilen senaryo 2 tablonun oluşması ve bu tabloların bir birine ait verilerinin tek bir sorguda gösterilmesi.
+
+## Not
+
+Buradaki En Önemli Konu Id mevzusu dataların bir birine bağlı olup olmadığını Kolonlardaki ilk tanımladığımız <b> Primary Key Ve Identity </b> Olan Kolonların <b>Idleri</b> ile anlayacağız.
+
+
+İlk Olarak Şehir Tablosunu oluşturuyorum
+
+Gayet normal bir biçimde tablomu oluşturdum <b>İdentity ve Primary Key</b> kesinlikle kullanıyoruz kullanmazsak <b>Entityframework</b>'e alışkanlıklarımız yatmaz ve ileride sıkıntılar yaşarız.
+
+
+### City (İl) Tablosu
+
+![](https://i.ibb.co/1mP2yX7/24.jpg)
+
+### County (İlçe) Tablosu 
+
+Bu tabloyu oluştururken aynı şekilde başlıyoruz CountyName (İlçe Adı) Ve En Son normal CityId yazıp sonrasında <b>References</b> ile  City(Şehir) tablomuza bağlıyoruz ve  <b>References</b> deki parantezlerin içerisine Bağladınız tablonun kolonun yazıyorsunuz ben CityId'yi bağladım.
+
+Ana mantık şuan burada pek anlamayabilirsiniz ama <b>EntityFramework</b>'e geçince daha fazla anlaşılacak City tablosunda County tablosundaki kolondan veri alabilir olacağız.
+
+
+## Kod
+
+Yukarıda </b>Entityframework<b> ile ilgili anlattım ancak  Sql'de  <b>References</b> yazmadan da bağlayabilirsiniz <b> Join </b> ile  de çözersiniz  ama ileride EntityFrameWork kullandığımızda çalışmayacak :)
+
+![](https://i.ibb.co/nLb4gxV/25.jpg)
+
+
+
+
+
 
 
 
