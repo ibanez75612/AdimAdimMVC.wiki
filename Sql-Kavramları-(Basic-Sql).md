@@ -383,3 +383,6 @@ Genel olarak Sql'de hiç bir tablo silinmez onun yerine  <b>IsActive</b> Kolonu 
 
  
 Buraya Kadar Okuduğunuz İçin Teşekkürler Herhangi Bir Soruda İletişime Geçebilirsiniz.
+
+Konu Hakkındaki Sql Scriptini
+<a href="https://github.com/furk4nyuksel/AdimAdimMVC/blob/master/SqlKonusuScript.sql">Buradan </a> Bulabilirsiniz
