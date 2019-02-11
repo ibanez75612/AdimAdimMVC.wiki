@@ -1,3 +1,16 @@
+## Web Mantığı Nedir Nasıl Çalışır  Yaşam Döngüsü (Life Cycle)
+Web sitelerine ilk olarak girdiğinizde beyaz bir sayfa beklersiniz ve o beyaz sayfadan sonra yavaş yavaş tasarımlar gelemeye başlar bu ne peki bu ne oluyor ?
+
+İlk Olarak Siteye Bir <b>Request</b> (İstek) Atıyorsunuz Sonrasında Sunucu (IIS) Size <b>Responce</b> (Yanıt) Veriyor Tasarımlar Gelmeye Başlıyor Ve Site Kullanılabilir Bir Hale Geliyor
+
+![](https://i.ibb.co/KLkdLFQ/lifecycle.gif)
+
+
+## PostBack Nedir ?
+İstemci bir talepte bulunduğunda sayfa sunucuya postalanır ve belirtilen işlemler sunucuda yapıldıktan sonra sayfa tekrar kendisine yönlendirilirse bu işleme <b>PostBack</b>  adı verilir.
+
+
+
 ## Asp.Net Nedir ?
 Öncelikle ASP ’nin açılımı Active Server Page olarak isimlendirilir. Açılımından da anlaşılacağı üzere, server taraflı bir web geliştirme teknolojisidir. Microsoft tarafından geliştirilmektedir. ASP.Net ile sadece Html tabanlı statik sayfalar değil, dinamik web sayfaları da oluşturabiliriz. 
 
@@ -14,19 +27,20 @@ MVC, uygulama geliştirmede (özellikle web uygulaması geliştirmede) önemli y
 ## Asp.Net'i Ne Ayaklandırır
 Asp.Net 'i  IIS (Internet Information Services) ile ayaklandırıp debug ederiz ve IIS destekli hostinglerde canlıya alırız.
 
-## Web Mantığı Nedir Nasıl Çalışır  Yaşam Döngüsü (Life Cycle)
-Web sitelerine ilk olarak girdiğinizde beyaz bir sayfa beklersiniz ve o beyaz sayfadan sonra yavaş yavaş tasarımlar gelemeye başlar bu ne peki bu ne oluyor ?
 
-İlk Olarak Siteye Bir <b>Request</b> (İstek) Atıyorsunuz Sonrasında Sunucu (IIS) Size <b>Responce</b> (Yanıt) Veriyor Tasarımlar Gelmeye Başlıyor Ve Site Kullanılabilir Bir Hale Geliyor
+## Nedir Bu Mvc ?
 
-![](https://i.ibb.co/KLkdLFQ/lifecycle.gif)
+<b>Model:</b> Veritabanına erişim, sınıflar(class),veritabanı ilişkileri gibi data ile ilgili işlemlerin yanısıra,<b> EntityFramework</b>, Linq tol Sql, NHibernate, Ado.Net gibi frameworkleri içerisinde bulunduran katmandır.  Kısacası data(veri) işlemleri bu katmanda gerçekleşir.
+
+<b>View:</b> istemcinin gördüğü arayüzü içeren katmandır, genellikle Model katmanındaki verinin kullanılması ile oluşturulur. View katmanının Model ve Controller katmanlarından ayrılması ile arayüz değişikliklerinin uygulamanın diğer katmanlarını değiştirmeye gerek kalmadan yapılabilmesi sağlanmıştır. <b>Html Js Ve Css</b> ile güzel görüntüler ortaya çıkarılır
+
+<b>Controller:</b> istemciden gelen isteği işlemek, Model ve View katmanları arasında köprü olmak gibi görevleri yerine getirir. Controller içerisinde bir veya daha fazla Action olabilir, genellikle her Action bir web sayfası üretmek için kullanılır.
 
 
-## PostBack Nedir ?
+![](https://i.ibb.co/7RN437R/MVCLife-Cycle.png)
 
-Tüm web programalama teknoloji ve dillerinde <b>PostBack</b> çok değerlidir çünkü bu kavram ömür boyu kullandığımız bir araç biraz bahsedeyim.
-İstemci bir talepte bulunduğunda sayfa sunucuya postalanır ve belirtilen işlemler sunucuda yapıldıktan sonra sayfa tekrar kendisine yönlendirilirse bu işleme <b>PostBack</b>  adı verilir.
 
+MVC uzun yıllardır bir çok framework’te ve programlama dilinde kullanılmış (Java, PHP, vb.) ve olgunlaşmış bir desendir. ASP.NET MVC sayesinde .Net framework dilleri ile MVC pattern kullanılarak hızlı çalışan, test edilebilir, tekrar kullanılabilir parçaları olabilen web uygulamaları geliştirilebilmesi sağlanmıştır.
 
 
 
@@ -35,7 +49,7 @@ Tüm web programalama teknoloji ve dillerinde <b>PostBack</b> çok değerlidir �
 Kaynakça:
 
 https://webmaster.kitchen/nedir-bu-asp-net/
-
+https://webmaster.kitchen/mvc-mimarisi-asp-net-mvc-nedir/
 http://asp.sitesi.web.tr/asp-nedir.html
-
+http://www.borakasmer.com/asp-net-mvc-nedir-ne-ise-yarar/
 https://www.kodlamamerkezi.com/asp-net/asp-nette-postback-ispostback-ve-autopostback-kavramlari/
