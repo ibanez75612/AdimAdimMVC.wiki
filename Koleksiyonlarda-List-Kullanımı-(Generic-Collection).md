@@ -108,7 +108,7 @@ Take kaç tane eleman alacağı söylenirse o kadar elemanı getirir. Take(30) d
 Kullanacağımız Metod "Any()"
 Any Where ile sorgu yapıldıktan sonra eğer bir kayıt döndürüyorsa true yada false döndürür kayıt dönüyorsa  "true" dönmüyorsa "false" döndürür
  
-<b>Ayrıca liste oluştururken İnstande parantezinden sonra kırlangıç parantezi {} ile virgül virgül giderek de eleman ekleyebiliriz. </b>
+<b>Ayrıca liste oluştururken İnstande parantezinden sonra süslü parantez {} ile virgül virgül giderek de eleman ekleyebiliriz. </b>
 örnek <b> {“Tht”,”ibanez75612”} </b>
 
 ## Kod
