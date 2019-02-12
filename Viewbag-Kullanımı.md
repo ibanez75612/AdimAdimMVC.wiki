@@ -22,3 +22,4 @@ Gif'de gördüğünüz gibi  <b>Viewbag</b> <b>Object</b> olduğu için içerisi
 
 Gif'de gördüğünüz gibi  <b>Scop(@)</b> ile <b>Viewbag.</b> yazıyorum hiç bir şey gelmiyor ancak dinamik olduğu için isimlere <b>Controller</b>'dan kesin olarak bakıyorum yanlış yazarsanız veri gelmez hatada vermez hiç bir şey olmamış gibi tepki verir.
 
+### Konu Projesi <a href="https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek2ViewBag">Git</a>
