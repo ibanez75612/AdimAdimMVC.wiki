@@ -70,7 +70,72 @@ Gördüğünüz gibi projemizi oluşturmuş olduk.
 
 ![](https://i.ibb.co/S5KZb4w/4.jpg)
 
-Gördüğünüz Gibi Model View Controller klasörü açıldı.
+Gördüğünüz Gibi <b>Model View Controller</b>  klasörü açıldı.
+
+Yukarıda yazdığım gibi ilk başta <b>Page</b>  oluşturmak için öncelikle bir <b>Controller</b>  oluşturmamız gerekiyor.
+Bizim <b>Controller </b> klasörümüz gördüğünüz gibi boş controllere sağ tıklayarak 
+
+![](https://i.ibb.co/QK4FsJs/1.jpg)
+
+Controller Oluşturma: <b>Controller</b> Klasörü => <b>Sağ Tık</b>  => <b>Add</b>  => <b>Controller</b>
+
+![](https://i.ibb.co/L0YT9ps/2.jpg)
+
+<b>Mvc5 Controller-Empty</b>'i Seçip <b>Add</b>'a basıyoruz.
+
+![](https://i.ibb.co/rfYNgw8/3.jpg)
+
+DefaultController Olarak bir text alanı geldi bu sondaki  <b>Controller</b> ismi hep olmalı genelde default olarak Hep 
+<b>HomeController</b> Olarak tanımlanır Home tanımlamazsanız ilk açılış sayfasında sıkıntı yaşarsınız birazdan o konuya değineceğim.
+
+![](https://i.ibb.co/18HBVk1/4.jpg)
+
+<b>Home</b> Controllerimizi Eklemiş Olduk
+
+![](https://i.ibb.co/7gQz3cR/5.jpg)
+
+Gördüğünüz gibi içerisinde <b>Index Action</b>'u var ve <b>Constructor</b>  <b>View</b> döndürüyor.
+Şimdi <b>Index Action</b>'u  geldi ama bir <b>View</b>'ı yok yani şuanda projeyi derler isek hiç bir şey açılmayacak ve çalışmayacak o yüzden bir adet view oluşturmamız gerekioyr
+
+ ![](https://i.ibb.co/Bn3K0pS/6.jpg)
+Action'ın başlangıcına sağ tıklayarak <b>Add View</b>'a tıklıyoruz 
+
+
+![](https://i.ibb.co/jkYtNZV/7.jpg)
+Daha sonrasında açılan ekranda ViewName kısmı <b>Action</b>'un ismini alıyor. Kesinlikle ellemiyoruz!!!
+
+Template kısmınıda Ellemiyoruz.
+
+Sonrasında <b>Use a Layout Page</b> kısmı otomatik tıklı geliyor onuda ellemiyoruz şuanda.
+
+Şuanlık bizim <b>Action</b>'a sağ tıklayıp <b>Add View</b>'a tıklayıp <b>Add</b>'a tıklamamız yeterlidir.
+
+
+
+![](https://i.ibb.co/1fYfzcH/8.jpg)
+
+Gördüğünüz gibi html sayfa açıldı View'a gelmiş olduk ve burada C# kodu yazabiliriz şuanda şuanda bir derleyip sayfamızı görelim.
+
+![](https://i.ibb.co/YttpDTv/9.jpg)
+
+Üst kısımda <b>IIS Express </b> 'e tıklayıp bekliyoruz.
+
+![](https://i.ibb.co/M9b3XJB/10.jpg)
+
+Gördüğünüz gibi açıldı ve hazır bir <b>template</b> var bunu  projeyi oluştururken default olarak veriyor.
+
+Üst kısımdaki <b>Url</b>'e bakarsanız <b>Home/Index</b> 
+
+</b>Home Controllerin</b> <b>Index View</b>'ı gördüğünüz gibi
+
+
+
+### Şimdi View içerisinde C# kodu ile şuanki saati görelim
+
+![](https://i.ibb.co/TgnFyr2/11.jpg)
+
+@ ile başlayıp  C# kodu yazabiliriz
+
 
 Kaynakça:
 
