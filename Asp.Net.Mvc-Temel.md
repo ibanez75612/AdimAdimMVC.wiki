@@ -153,7 +153,7 @@ Gördüğünüz gibi açıldı ve hazır bir <b>template</b> var bunu  projeyi o
 İşaretlediğim kısma <b>Controller</b>: çift tırnaklı kısma "Controller Adı" <b>Action</b>: çift  tırnaklı kısma "Action Adı" yazarsanız açılış sayfanız o belirlediğiniz sayfa olur. 
 
 
-Kaynakça:
+## Kaynakça:
 
 
 
