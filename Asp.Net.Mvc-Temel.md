@@ -17,9 +17,15 @@ Web sitelerine ilk olarak girdiğinizde beyaz bir sayfa beklersiniz ve o beyaz s
 ## Asp.Net Hangi Platformlarda Çalışır ?
 Asp.Net Web Platformunda Çalışmaktadır. 
 
+## Asp.Net Hangi Geliştirme Platformunda Geliştirilir.
+<b>Visual Studio </b> 2010 ve üstü - Son Sürüm Olan 2017 Tavsiye Edilir.
 
-## Asp.Net Bir Programlama Dilimidir ?
-Asp.net bir teknolojidir bir programlama dili değildir ve <b>C#</b> veya <b>Vb.Net</b> ile (<b>Backend</b>'i) yazılır. <b>Html Js</b> ile (<b>Tasarım</b>kısmı )desteklenir.
+Sürüm Olarak <b>Visual Studio </b>'nun Sürümü Bulunmaktadır <b>Community,Professional</b> ve <b>Enterprise</b>
+
+Community Ücretsiz olduğundan bunu kullanmanızı tavsiye ederim <b>Professional</b> ile çoğu işi yapmaktadır. Bir tek </>CodeLens</b> özelliğini desteklememektedir.
+
+## Asp.Net  Bir Programlama Dilimidir Hangi Diller İle Çalışır ?
+Asp.net bir teknolojidir bir programlama dili değildir ve <b>C#</b> veya <b>Vb.Net</b> ile (<b>Backend</b>'i) yazılır. <b>Html Css Js</b> ile (<b>Tasarım</b>kısmı )desteklenir.
  
 ## Asp.Net.Mvc Nedir ?
 MVC, uygulama geliştirmede (özellikle web uygulaması geliştirmede) önemli yere sahip mimari desenlerden biridir. Günümüzde MVC denince akla Microsoft’un geliştirdiği ASP.NET MVC Framework gelmektedir, oysa 1979 yılından beri (Microsoft 1975 yılında kurulmuştur) yazılım dünyasında yer almaktadır.
@@ -41,7 +47,6 @@ Asp.Net 'i  IIS (Internet Information Services) ile ayaklandırıp debug ederiz 
 
 
 MVC uzun yıllardır bir çok framework’te ve programlama dilinde kullanılmış (Java, PHP, vb.) ve olgunlaşmış bir desendir. ASP.NET MVC sayesinde .Net framework dilleri ile MVC pattern kullanılarak hızlı çalışan, test edilebilir, tekrar kullanılabilir parçaları olabilen web uygulamaları geliştirilebilmesi sağlanmıştır.
-
 
 
 
