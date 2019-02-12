@@ -48,6 +48,7 @@ Asp.Net 'i  IIS (Internet Information Services) ile ayaklandırıp debug ederiz 
 
 MVC uzun yıllardır bir çok framework’te ve programlama dilinde kullanılmış (Java, PHP, vb.) ve olgunlaşmış bir desendir. ASP.NET MVC sayesinde .Net framework dilleri ile MVC pattern kullanılarak hızlı çalışan, test edilebilir, tekrar kullanılabilir parçaları olabilen web uygulamaları geliştirilebilmesi sağlanmıştır.
 
+ 
 
 ## Asp.Net.Mvc Projesi Nasıl Oluşturulur ?
 
@@ -140,7 +141,21 @@ Gördüğünüz gibi açıldı ve hazır bir <b>template</b> var bunu  projeyi o
 
 <b>{}</b>(Scop)açıp arasına <b>C#</b> kodunu yazıyoruz ve <b>html</b> arasına <b>@</b> koyup <b>degişkeni</b> adıyla çağırıyoruz gördüğünüz gibi çok basit ve kullanışlı.
 
+
+### Şimdi Neden İlk açtığımız Controllerımız Adı Home Ben başka Bir İsim  İstiyorum Diyorsanız.
+
+![](https://i.ibb.co/5Y093jn/13.jpg)
+
+<b>App_Start</b> Klasörüne Geliyoruz. içerisine girerek çift tık ile <b>RouteConfig</b>'i açıyoruz.
+
+![](https://i.ibb.co/zFNxFBc/14.jpg)
+
+İşaretlediğim kısma <b>Controller</b>: çift tırnaklı kısma "Controller Adı" <b>Action</b>: çift  tırnaklı kısma "Action Adı" yazarsanız açılış sayfanız o belirlediğiniz sayfa olur. 
+
+
 Kaynakça:
+
+
 
 https://webmaster.kitchen/nedir-bu-asp-net/
 https://webmaster.kitchen/mvc-mimarisi-asp-net-mvc-nedir/
