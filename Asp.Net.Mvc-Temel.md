@@ -49,7 +49,28 @@ Asp.Net 'i  IIS (Internet Information Services) ile ayaklandırıp debug ederiz 
 MVC uzun yıllardır bir çok framework’te ve programlama dilinde kullanılmış (Java, PHP, vb.) ve olgunlaşmış bir desendir. ASP.NET MVC sayesinde .Net framework dilleri ile MVC pattern kullanılarak hızlı çalışan, test edilebilir, tekrar kullanılabilir parçaları olabilen web uygulamaları geliştirilebilmesi sağlanmıştır.
 
 
+## Asp.Net.Mvc Projesi Nasıl Oluşturulur ?
 
+![](https://i.ibb.co/3YrYyDx/1.jpg)
+
+File => New Project'e bastıktan sonra  <b>Visual C# </b> Kısmından   <b>Asp.Net Web Application (.NetFramework) </b> 'ı seçiyoruz
+Name kısmına ise belirlediğmiz proje adını Giriyoruz 
+
+Solition kısmına genel bir isimlendirme veriyoruz. Ve daha sonra  <b>OK</b>'a basıyoruz.
+
+
+![](https://i.ibb.co/28NgB2R/2.jpg)
+
+Önümüze böyle bir pencere geliyor. Buradan  üstteki kutucuklardan <b>Empty</b> seçeneğini seçip
+<b>Add folders And core references for: </b> kısmından ise <b>MVC</b> tikini işaretliyoruz.
+
+![](https://i.ibb.co/fDqxb3B/3.jpg)
+
+Gördüğünüz gibi projemizi oluşturmuş olduk.
+
+![](https://i.ibb.co/S5KZb4w/4.jpg)
+
+Gördüğünüz Gibi Model View Controller klasörü açıldı.
 
 Kaynakça:
 
