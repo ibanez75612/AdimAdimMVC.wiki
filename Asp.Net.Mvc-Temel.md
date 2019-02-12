@@ -158,7 +158,11 @@ Kaynakça:
 
 
 https://webmaster.kitchen/nedir-bu-asp-net/
+
 https://webmaster.kitchen/mvc-mimarisi-asp-net-mvc-nedir/
+
 http://asp.sitesi.web.tr/asp-nedir.html
+
 http://www.borakasmer.com/asp-net-mvc-nedir-ne-ise-yarar/
+
 https://www.kodlamamerkezi.com/asp-net/asp-nette-postback-ispostback-ve-autopostback-kavramlari/
