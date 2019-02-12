@@ -134,8 +134,11 @@ Gördüğünüz gibi açıldı ve hazır bir <b>template</b> var bunu  projeyi o
 
 ![](https://i.ibb.co/TgnFyr2/11.jpg)
 
-@ ile başlayıp  C# kodu yazabiliriz
+<b>@</b> ile başlayıp  <b>C# kodu</b> yazabiliriz
 
+![](https://i.ibb.co/85NX5R9/12.jpg)
+
+<b>{}</b>(Scop)açıp arasına <b>C#</b> kodunu yazıyoruz ve <b>html</b> arasına <b>@</b> koyup <b>degişkeni</b> adıyla çağırıyoruz gördüğünüz gibi çok basit ve kullanışlı.
 
 Kaynakça:
 
