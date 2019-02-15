@@ -30,7 +30,7 @@ gördüğünüz gibi Google'ın kullandığı Action aslında kod olarak böyle 
 
 Örnekte gördüğünüz gibi  ara Parametresi bizim oluşturduğumuz bir değişken görevi görüyor içerisinde arama yaptım tht geçiyor ise if'e girecek geçmiyor ise girmeyecek ve bir <b>Viewbag<b>'e yazdırdım.
 
-Şimdi <b>Arama</b> isimli <b>Action</b>'uma View oluşturdum.
+Şimdi <b>Arama</b> isimli <b>Action</b>'uma  <b>View</b> oluşturdum.
 
 ![](https://i.ibb.co/tZMyR6L/4.jpg)
 
@@ -50,6 +50,43 @@ Gördüğünüz gibi ekranda hatalı Parametere var urlde şuanda <b>QueryString
 
 
 Gördüğünüz gibi Parametre bulundu eşittir den sonra "tht" yazdığımızı anladı.
+
+
+## Birden Fazla Parametre Kullanabilirmiyim ?
+
+Birden fazla parametre kullanabilirsiniz onun kullanımı da <b> Localhost/Controlleradı/ActionAdı?değişken1&değişken2 </b> şeklinde yazılır.
+
+### Örnek 2 Parametreden Oluşan Ve Parametre Olarak Nick Ve Yaş Alan Actionu Oluşturun  Eğer Nick Ve Yaş Parametresi Boş Değilse Onları View'a Yazdırın.
+
+![](https://i.ibb.co/SrzkQj8/8.jpg)
+
+Gördüğünüz gibi parametreye ilk değişkenin  yanına virgül ile ekleyerek yanına diğer parametreyi de yazmış oldum.
+
+if ile boş değilse kontrolü yaptım eğer parametreler boş değilse Parametreden ne geliyorsa onu ekrana yazacağım. <b>View </b> oluşturdum ve <b>Viewbag</b>ile datayı <b>View</b>'a aktardım.
+
+
+![](https://i.ibb.co/GnLQXLd/10.jpg)
+<b>View</b>'da  if ile <b>Viewbag</b> result boş değilse yas ve nick <b>Viewbag</b>'ini sayfaya yazdırıyorum.
+
+
+![](https://i.ibb.co/6FYnFRJ/9.jpg)
+Gördüğünüz gibi derleyince patladı sebebi <b>İnt değişkenler </b> default olarak bir <b>değer</b> almalı almazlarsa <b>null </b> gelemeyeceği için patlarlar
+
+![](https://i.ibb.co/FnxdQvH/11.jpg)
+
+Gördüğünüz gibi yas değişkenine = ile değer atamış oldum ve 0 yaptım default olarak 0 olarak çalışacak
+
+![](https://i.ibb.co/fpXmFbH/12.jpg)
+
+Gördüğünüz gibi tekrardan parametre bulunamadı dedi if'e takılmış oldu şimdi elimizle parametreyi yazıp çalıştıralım
+
+![](https://i.ibb.co/0rFrRBb/13.jpg)
+
+Parametreyi elimle verdim  ve   &  ile ikinci Parametreyi de ekledim  
+
+
+## Bu konuyu burada bitirmiş olduk. :)
+
 
 Kaynakça
 
