@@ -1,10 +1,74 @@
 ## EntityFramework Nedir ? 
-<b>EntityFramework</b> Microsoft tarafından geliştirilen .Net tabanlı bir <b>ORM</b> “Object Relational Mapping” aracıdır. Veritabanı ile köprü bir araçtır örneğin database'inizi oluşturdunuz ve o database'de bir çok tablo ve kolonları bulunmakta <b>EntityFrameWork</b> bu konuda Veritabanındaki tabloları class’lara, kolonları property’lere, kayıtları ise objelere dönüştürerek uygulamanın direkt olarak veritabanına erişmesine gerek kalmadan tüm veritabanı işlemlerini gerçekleştirir. Böylelikle hiç <b>sql</b> <b>query</b>si yazmayız ve bizim yazdıgımız <b>Linq</b> sorgularını alıp <b>Sql</b> <b>Query</b>'sine çevirir.
+<b>EntityFramework</b> Microsoft tarafından geliştirilen .Net tabanlı bir <b>ORM</b> “Object Relational Mapping” aracıdır. Veritabanı ile köprü bir araçtır örneğin database'inizi oluşturdunuz ve o database'de bir çok tablo ve kolonları bulunmakta <b>EntityFramework</b> bu konuda Veritabanındaki tabloları class’lara, kolonları property’lere, kayıtları ise objelere dönüştürerek uygulamanın direkt olarak veritabanına erişmesine gerek kalmadan tüm veritabanı işlemlerini gerçekleştirir. Böylelikle hiç <b>sql</b> <b>query</b>si yazmayız ve bizim yazdıgımız <b>Linq</b> sorgularını alıp <b>Sql</b> <b>Query</b>'sine çevirir.
 
 ## Linq Nedir ?
 
 <b>LINQ</b> kodlarımız içerisinde, farklı dil kullanmadan, çeşitli ortamlardaki verileri sorgulayıp, filtrelemek için kullanılır. Örneğin <b>Linq</b>'yu<b> Generic Collectionlar</b>da da kullanabilirsiniz.<b> Where Select Count Sum GroupBy</b> gibi birebir <b>Sql</b> ile aynı şeyleri sorgular.
 
 
+## EntityFramework Model Nedir ?
+<b>EntityFrameWork</b>  kullanırken oluşturduğumuz database'in tabloları bulunur ve bu tabloları  <b>EntityFrameWork</b>  tabloların isimlerini <b>Classlara</b> çevirip her tablo kolonunu alıp <b>Property</b>'i oluşturur ve bu oluşuma <b>Model<b> denir.
+
+## Model Nasıl Oluşturulur ?
+Model oluşturmadan önce bir database'iniz  olamalı ve o database'deki ilk kolonda <b>Primary key</b>  olmak zorunda olmazsa <b>EntityFramework</b> tabloyu algılamaz.
+
+Şimdi örneklerle gideceğiz ama önce bir database ve tablo oluşturalım 
+
+`Create Database School`
+
+`Use School`
+
+`Create table Teacher (TeacherId int identity primary key,TeacherName nvarchar(50),CreateDate datetime,IsActive bit,IsDelete bit)`
+
+![](https://i.ibb.co/8z01BKD/2.png)
+
+Database yukarıdaki tabloyu ekledim ve execute ettiğimizi varsayıyorum şimdi bir console uygulamasından devam edeceğiz.
 
 
+
+![](https://i.ibb.co/PWgJswV/1.png)
+
+<b>Projemize sağ tıklıyoruz => Add => New Item </b>
+
+![](https://i.ibb.co/c2kz1yP/3.png)
+Daha sonra böyle bir ekran açılır ve buradan sol kısımdan <b>Datayı</b> seçiyoruz daha sonra <b>Ado.Net Entity Data Model </b>'i seçiyoruz ve Add'e basıyoruz.
+
+
+![](https://i.ibb.co/ysqXMbb/4.png)
+
+Daha sonra <b>New Connection'a</b> basıyoruz.
+
+![](https://i.ibb.co/4gKqgcX/5.png)
+
+Ve burada <b<ServerName</b> olan yere <b>Connection Name</b>'e sqldeki bağlandınız connection name'i yazıyoruz (genelde bilgisayar adı olur)
+
+
+![](https://i.ibb.co/C0zQWtm/6.png)
+
+Gördüğünüz gibi benim bilgisayarımın adı Dev ben Dev yazdım alt kısımda da oluşturduğumuz Database adını seçtim `School` Ok'a bastım.
+
+
+![](https://i.ibb.co/2SKcQDF/7.png)
+
+daha sonrasında böyle bir ekran geldi ve bu ekranda <b>dikkat</b> edeceğimiz yer <b>SchoolEntities</b> uzantılı kısımı bir yere not alıyoruz.
+
+![](https://i.ibb.co/LRp5tRM/8.png)
+
+Burada <b>EntityFramework 6.x </b> olanı seçiyoruz  yani güncel olan sürümü
+
+![](https://i.ibb.co/YQW1nMm/9.png)
+
+Daha sonra burada Table kısmından tablomuzu seçiyoruz ve alt kısımda 3 tane check kısmı çıkıyor ilk kısmı seçmiyoruz sebebi onu seçersek tablo adlarının sonuna  ek olarak <b>s</b> takısı ekliyor.  daha sonra Finish'e tıklıyoruz
+
+![](https://i.ibb.co/CtQmH4P/10.png)
+
+gördüğünüz gibi tablomu gösteren bir ekran geldi ve sağ tarafta bir model var.
+
+
+![](https://i.ibb.co/CsPKT40/11.png)
+
+<b>Solition</b> kısmındaki <b>Model'a</b> tıklayınca içinde Teacher.cs adlı bir class olduğunu göreceksiniz  ve içerisinde propertyler var tablo kolonlarımızın adıyla aynı ve sqldeki değişkenler C# a uygun olanlar ile eşleştirilmiş.
+
+Ve  böylece <b>Modeli</b> oluşturmuş olduk.
+
+## EntityFramework Nasıl Kullanılır ?
