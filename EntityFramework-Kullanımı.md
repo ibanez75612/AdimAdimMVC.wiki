@@ -40,7 +40,7 @@ Daha sonra <b>New Connection'a</b> basıyoruz.
 
 ![](https://i.ibb.co/4gKqgcX/5.png)
 
-Ve burada <b<ServerName</b> olan yere <b>Connection Name</b>'e sqldeki bağlandınız connection name'i yazıyoruz (genelde bilgisayar adı olur)
+Ve burada <b>ServerName</b> olan yere <b>Connection Name</b>'e sqldeki bağlandınız connection name'i yazıyoruz (genelde bilgisayar adı olur)
 
 
 ![](https://i.ibb.co/C0zQWtm/6.png)
@@ -72,3 +72,40 @@ gördüğünüz gibi tablomu gösteren bir ekran geldi ve sağ tarafta bir model
 Ve  böylece <b>Modeli</b> oluşturmuş olduk.
 
 ## EntityFramework Nasıl Kullanılır ?
+
+Ben size şimdilik hızlı kavramanız için <b>Console</b>'da göstereceğim. 
+
+![](https://i.ibb.co/wKDP4vV/entitygif.gif)
+
+Öncelikle nerede yazarsak yazalım <b>EntityFramework</b>'ün instance'ını almalıyız. Bunun ismi genel olarak <b>DatabaseAdı+Entities</b> gibi bir şey oluyor. yukarıdaki gift gibi modeli oluşturduktan sonra entites yazarak instance alıyoruz.
+
+## Örnek  Model İle Nasıl Veri Eklerim ?
+
+![](https://i.ibb.co/w0XhtzG/Entity-Add.gif)
+
+Gördüğünüz gibi yukarıda bir `Teacher` tablosu oluşturmuştum bu tabloyu <b>EntityFramework</b> modeli Tablo için class yazmıştı bizde bu classı instance alıp içerisini koleksiyon gibi doldurduk daha sonra  `db.Teacher.Add(addTeacher)` halinde eklemiş olduk.
+
+### Dikkat burada `Db.SaveChange()` yi unutursanız hiç bir şekilde Veri database'e gitmez..
+
+<b> Şimdi Consolu Çalıştırıp Yazdığımız Modeli Ekleyelim </b>
+
+![](https://i.ibb.co/Wgdg4dq/12.png)
+
+Gördüğünüz gibi veri eklenmiş.
+
+## EntityFramework İle Çoklu Veri Ekleme
+
+![](https://i.ibb.co/w0XhtzG/Entity-Add.gif)
+
+İlk Olarak 50 kere dönen for yazdım daha sonra tekrar aynı model yazıp instance aldım içerisini elimle doldurdum.
+Daha sonrasında `TeacherName` kolonunu <b>Guid</b> (30 karakterli bir karışık karakterli ifade yazar) ile eklemiş olduk
+`db.Teacher.Add(addTeacher) ` ile for her döndüğünde otomatik ekleyecek en son for bittiğinde ise `db.SaveChanges()` ile veritabanına kaydetmiş oluyoruz.
+
+`db.SaveChanges() `'i for bittikten sonra yazma sebebimiz her dönüşünde veritabanına eklemesin komple işlem bittikten sonra eklemek istememiz.
+
+## EntityFramework İle Veriyi Nasıl Listeleriz ?
+
+
+
+ 
+ 
