@@ -5,6 +5,9 @@
 
 <b>LINQ</b> kodlarımız içerisinde, farklı dil kullanmadan, çeşitli ortamlardaki verileri sorgulayıp, filtrelemek için kullanılır. Örneğin <b>Linq</b>'yu<b> Generic Collectionlar</b>da da kullanabilirsiniz.<b> Where Select Count Sum GroupBy</b> gibi birebir <b>Sql</b> ile aynı şeyleri sorgular.
 
+## Bilinmesi Gereken
+
+Bu konuya gelmeden Önce <b>Sql ve  Koleksiyon </b> konuları bitirilmeli yoksa buradan hiç bir şey anlamazsınız.
 
 ## EntityFramework Model Nedir ?
 <b>EntityFrameWork</b>  kullanırken oluşturduğumuz database'in tabloları bulunur ve bu tabloları  <b>EntityFrameWork</b>  tabloların isimlerini <b>Classlara</b> çevirip her tablo kolonunu alıp <b>Property</b>'i oluşturur ve bu oluşuma <b>Model<b> denir.
@@ -103,9 +106,76 @@ Daha sonrasında `TeacherName` kolonunu <b>Guid</b> (30 karakterli bir karışı
 
 `db.SaveChanges() `'i for bittikten sonra yazma sebebimiz her dönüşünde veritabanına eklemesin komple işlem bittikten sonra eklemek istememiz.
 
-## EntityFramework İle Veriyi Nasıl Listeleriz ?
+## Örnek  EntityFramework İle Veriyi Nasıl Listeleriz ?
 
-
+Buraya kadar gelip koleksiyon konusunu göz geçirmediyseniz buradan önce bir bakmanızı öneririm şimdi<b>List</b> olarak databaseden gelen ögretmenleri  listeleyip console ekranında göstereceğiz.
 
  
+![](https://i.ibb.co/w0XhtzG/Entity-Add.gif)
  
+Gif de gördüğünüz gibi `var ` tipinde bir değişken oluşturdum daha sonrasında o var'a `Linq `sorgusu yazdım. `db.TabloAdı().ToList()` şeklinde yazdım daha sonra `Foreach` ile dönüp `Console.WriteLine()` ile verileri ekrana yazmış oldum.
+
+## Örnek EntityFramework  İle  Tekli Veriyi Nasıl Getiririz ?
+
+Burada `SingleOrDefault(); ` 'u öğreneceğiz  `SingleOrDefault(); ` <b> veriyi tek bir şekilde getirmeye yarar tek sonuç getirir ya null yada veriyi döndürür </b>. 
+
+![](https://i.ibb.co/9qZP93T/singleordefalt.gif)
+
+Burada <b>Lambda</b> da kullanmış olduk ancak bunu koleksiyon konusunda anlatmıştım.
+
+kodda gördüğünüz gibi sql sorgusu gibi 1 idli üyeyi çağırdım ve oda tek sonuç döndürüyor bu yüzden `Foreach`ile dönememe gerek yok
+
+## Örnek EntityFramework İle Veri Güncellemek
+
+![](https://i.ibb.co/DWBMth5/Update-Entity.gif)
+
+Veri güncelleme mantığı aynı tek id ile eşleşen kaydı getirmekle aynı mantık  1 kayıt getiren bir sorgu yazıyoruz. daha sonrasında `var` olan değişkende `Query.TeacherName="Ayşe Hoca"` şeklinde değiştirmiş oluyoruz. Ve en son olarak `db.SaveChange()`'i unutmuyoruz.
+
+
+
+##  Örnek  EntityFrameWork İle Veri Silmek
+
+Genelde <b>EntityFramework</b>   ile veri silme işlemi yapılmaz sebebi bir birine bağlı olan verileri ileride sıkıntı çıkarması ancak size burada basit bir örnek göstermek istedim.
+
+Burada aynı tek kayıt çeker gibi sorgumuzu yazdık daha sonra onu alıp ` db.TabloAdı.Remove(query);`  şeklinde yazdık            `db.SaveChanges();` ile database'e kayıt etmiş olduk ve kayıt gitti.
+
+## EntityFramework İle Bağlantılı Tablodan Veri Çekme
+
+Öncelikle Database'e yeni tablomuzu ekliyoruz bu tablu dersler tablosu olacak bunun içerisinde ders ekleyip derslerden dersi hangi hocanın verdiğini bulacağız. gördüğünüz gibi <b>refences</b> kullandım bunu bilmiyorsanız <b>Sql</b> tekrar konuma bir bakın.
+
+## Sql Kodu:
+
+`Create table Lessons (LessonsId int identity primary key, LessonsName nvarchar(50),TeacherId int references Teacher(TeacherId),IsActive bit, IsDeleted bit)`
+
+![](https://i.ibb.co/kB3zR8z/13.png)
+
+Zaman kaybetmemek adına  4 adet hızlıca zaman ekledim.
+
+## Örnek Dersleri Hocaları İle Birlikte Sıralayınız.
+
+Öncelikle tekrardan projemiz dönüp modeli güncellememiz gerekiyor çünkü yeni tablo ekledik ve bunun geçerli olması için Lesson classı olmalı bunu da şimdi güncelleyelim
+
+
+![](https://i.ibb.co/Nt1MMZJ/update-Model.gif)
+
+Gif'i takip ederek  tabloyu güncelleyebilirsiniz.
+
+
+![](https://i.ibb.co/3kwtwfz/foreignkey.gif)
+
+Şimdi burada yaptığımız senaryoda tüm `Lessons `tablosunu listeledik ve bu tabloyu `Foreach ` ile döndük daha sonra dönerek  ders adı olan `item.LessonsName ` kolonunu çağırdık aynı zaman da` item.Teacher.TeacherName` ile Teacher tablosundan Teacher.Name kolonunu çağırıp ekrana yazdık veriyi çağırmak tablo bağlı ise bu kadar basit.
+
+
+## Örnek Foreach İle Dönmeden Bağlı Kayıt Getirmek
+
+![](https://i.ibb.co/NYVG3Bs/singleforeign.gif)
+
+Burada yapmamız gereken mevzu aynı `where `ile veriyi istenilen id'de olan veriyi getirmek daha sonra bağlı olduğu tablo ile . şeklide gidip  veriyi getirmek.
+
+
+![](https://i.ibb.co/NYVG3Bs/singleforeign.gif)
+ 
+
+Konunun Linki 
+
+
