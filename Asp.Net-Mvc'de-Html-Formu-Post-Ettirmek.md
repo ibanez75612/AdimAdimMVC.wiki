@@ -80,3 +80,29 @@ Gördüğünüz gibi <b>Post Actionu'nuna</b> parametre verdim oda  <b>inputlar 
 Burada <b>Post Actionu'nu</b>  açmadan önce ilk <b>action'ın </b> hemen üstüne <b>[HttpGet]</b> ekliyorum bunun sebebi şimdi açacağım <b>Post Action'u</b> ile aynı isimde koyacağım için post metodumun başına <b>[HttpPost]</b> 'u ekliyorum. Eğer   <b>[HttpGet]</b> ve   <b>[HttpPost]</b> 'u eklemeseydim site açılırken hata verecekti çünkü ikiside aynı hangi <b>actiona </b> gireyim gibi bir şey diyecekti.
 
 
+![](https://i.ibb.co/5cjPCNh/6.jpg)
+
+Gördüğünüz gibi <b>EntityFramework</b> ile kaydetme işlemini yazdım inputtdaki verileri parametre olarak aldım <b> şimdi tekrardan html kısma gelip formu action'a bağlayacağız. </b>
+
+
+![](https://i.ibb.co/yF246NY/post.gif)
+
+<b>View'a </b> döndüğümde <b>Register Actionu'muza Post</b> edebilmemiz için  <b>`@using (Html.BeginForm("Register", "Home", FormMethod.Post)) `  </b> yani Html.Helper ile form tagi oluşturmuş olduk.,
+
+
+
+` <form action="~/Home/Register" method="post"></form>` bu şekilde de post ettirebilirdik ancak bu şekilde  html yazmış olacaktı olası domain değişme veya proje bir klasör ileri gittiğinde yolda bir sıkıntı olabilirdi ancak <b>Html.Beginform </b> da böyle bir sıkıntı olmaz
+
+buarada her <b> Html helper</b> kullanırken using kullanılmaz <b>using </b>işlemi 1 kere çalış ve sonra bir daha sunucuda bellekte yer bırakma anlamına gelmektedir.
+
+## Şimdi çalıştırıp debug yöntemi ile sonucu görelim.
+
+![](https://i.ibb.co/H4g7Pjm/SAVEPOST.gif)
+
+burada gördüğünüz gibi <b>inputtan Name'e </b>verilen isimleri parametrede string olarak çağırınca textboxa yazdığımız veriler gelmiş oluyor.
+
+Ayrıca sayfa bir yere yönlendirdi oda çalışmadı yönlendirme işlemini yapan  `return RedirectToAction("Index","Home");`
+Home Controllerin Index Action'una Gitti. bizde olmadığı içinde o indexin  <b> View'ı </b> hata vermiş oldu. boş bıraktığımızda <b>required'ın boş alandaki kısımıda hata verdiğini gördünüz  </b>  benim bilgisayarım İngilizce olduğu için hata İngilizce patladı :)
+
+
+
