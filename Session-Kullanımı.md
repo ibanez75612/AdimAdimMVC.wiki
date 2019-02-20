@@ -102,3 +102,15 @@ Eğer kullanıcı giriş yapmadıysa giriş yap yaptıysa ise hoş geldin şekli
 
 Layoutta Application Name'den sonra gördüğünüz gibi bir  if açtım <b>Session </b> varsa eğer bu kişinin login olduğunu bildigimizden bir adet appuser nesnesi oluşturuyoruz bu appuser ne derseniz model tablomuzun adında bir class oluşturdu ve bu model olduğu için bunu alıyoruz <b>Session </b> ile <b>cast </b> ediyoruz <b>cast </b>  etmezsek sessionu önceki örnekteki gibi çağırırsak çalışmaz çünkü model'da birden fazla veri olduğu için onu decrypt edemez o yüzden Appuser'e <b>cast </b>  ettim ve daha sonra  `<h3>@user.UserName</h3>` ile veriyi çekmiş oldum.
 
+
+ ![](https://i.ibb.co/51hd1pX/session.gif)
+
+Resimde gördüğünüz gibi bir senaryo oldu ama eğer kullanıcı giriş yapmış ise onu direk anasayfaya gönderelim bug falan çıkamasın üzerimize
+
+![](https://i.ibb.co/MD8kRgn/10.png)
+
+gördüğünüz gibi getactionuna if ile session var ise direk anasayfaya git diyorum yok ise sayfayı göster ki kullanıcı giriş yapsın diyorum. 
+
+
+<b> Okuduğunuz için teşekkürler ayrıca login actionu yerine register ismi vermişim dalgınlığıma gelmiş aslında ismi login olmalıydı </b>
+
