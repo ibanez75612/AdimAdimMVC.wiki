@@ -58,4 +58,19 @@ ilk olarak foreach ile Model'i döndürdüm Modeli çekerken `Model` yazarak çe
 ![](https://i.ibb.co/N77WkKS/table.gif)
 
 
+## Parametreden Gelen Id'ye Göre Kategorileri Listeleyiniz
 
+![](https://i.ibb.co/VtntnYR/3.jpg)
+
+GetCategory adında bir <b>Action</b> Oluşturdum  ve parametre olarak <b>Id</b> aldırdım daha sonra o parametreden gelen değere göre sorgu atıyorum ve parametrede hata olmasın diye ilk değerini 0 verdim  <b>return View'in</b> içerisinde göndermiş oldum ön yüzde işim bitmiş oldu şimdi <b>View </b> oluşturalım.
+
+
+![](https://i.ibb.co/G0qwMzY/4.jpg)
+Burada gördüğünüz gibi modele direk Category tablosunu yazdım tek veri geldiği için burada <b> list şeklinde kullanılmaz</b> 
+
+daha sonrasında` @Model.CategoryName` şeklinde veriyi çektim burada <b> foreach ile dönmüyoruz sebebi tek veri geldiği için döneceğimiz bir data yok </b>
+
+
+## Kısa Özet
+
+Bu konuda  <b>Controller</b> da aldığımız büyük dataları <b>View'ın </b> parametresine atıp model şeklinde çekmeyi öğrendik çoklu gelen datalarda </b>List<Tablo adı></b> şeklinde tekli gelen datalarda sadece tablo adının modelini çağırarak çekmiş olduk.
