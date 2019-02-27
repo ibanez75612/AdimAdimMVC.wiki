@@ -24,7 +24,7 @@ Html helper yazarken 7 farklı parametre sunuyor bize en uygun olan bu gösterdi
 
 ## Html Helper İle Tamamlanmış Hali
 
-Resimde gördüğünüz gibi ilk kısma isim verdim (name ve id otomatik yazıyor) ikinci kısımda value istiyor onuda string.empty diyerek boş gelsin dedim daha sonra html propertylerini yazdım placeholder class gibi şeyleri eklemiş oldum.
+Resimde gördüğünüz gibi ilk kısma isim verdim (name ve id otomatik yazıyor) ikinci kısımda value istiyor onuda string.empty diyerek boş gelsin dedim daha sonra html attributelerini yazdım placeholder class gibi şeyleri eklemiş oldum.
 
 ![](https://i.ibb.co/7RXxxqW/3.jpg)
 
@@ -41,7 +41,35 @@ A href kullanırken hreft kısmında bir link vermemiz gerekiyor ve bu durumda b
 
 o yüzden burada `@Url.Action kullanarak olayı çözeceğiz`
 
-![](https://i.ibb.co/VY4Y5bZ/5.jpg)
+![](https://i.ibb.co/85D8GFT/5.jpg)
+
+## Html.ActionLink Kullanımı 
+
+Html.ActionLink htmldeki <a hreft> tagının bir bir kopyasıdır.
+
+ilk olarak html halini yazdım class olarak buton classı verdim ki görünümü buton gibi olsun diye
+
+daha sonrasında ise razor syntaxlı olanı yazdım orada ilk kısma <a>Linke Git</a> şeklinde gözükecek olan text'i verdim daha sonrasında gideceği action ve gideceği controller daha sonrada html attribute verdim yani class'ı eklemiş oldum.
+
+![](https://i.ibb.co/98M87cM/6.jpg)
+
+## Çoklu Html ActionLink Kullanımı
+
+## Action Tarafı
+
+Burada  birden fazla kullanmak istersen ne yapacağımızı göreceğiz örnek olarak bir tane SelectListİtem göstereceğim oda dropdown gibi düşünün text ve value değeri tutuyor bizde bunu list şeklide oluşturduk daha sonra for ile 500 kere döndüm daha sonrasında ise model'e göndermiş oldum.
+
+bir action daha oluşturdum list item'da olan value kolonları onun id parametresine Html.ActionLink ile Yönlenecek.
+
+![](https://i.ibb.co/9pmH86M/7.jpg)
+
+## View Tarafı 
+
+Veriyi model olarak attığım için model ile çekiyorum ve list olarak selectlistitem tipinden alıyorum  daha sonra foreach ile modeli dönüyorum ve HtmlActionLinki oluşturuyorum adını modelden gelen text'i verdim ve daha sonra yukarıdaki açtığım GetData actionuna bağladım ve controlleride bağlamış oldum daha sonrasında ise parametre olarak id aldığı için id=item.value dedim daha sonrasında html attribute olarak buton class'ını vermiş oldum
+
+![](https://i.ibb.co/xzP2myN/8.jpg)
 
 
+## Yazının Projesi
 
+[Html Helper Konusu](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek9HtmlHelperKonusu)
