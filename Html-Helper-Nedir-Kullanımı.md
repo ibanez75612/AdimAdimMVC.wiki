@@ -69,6 +69,15 @@ Veriyi model olarak attığım için model ile çekiyorum ve list olarak selectl
 
 ![](https://i.ibb.co/xzP2myN/8.jpg)
 
+## Görünümü 
+
+gördüğünüz gibi tıklayınca GetData actionuna gidecek ama ben onun view'ını yapmadım projenin linki alt kısımdadır.  
+
+![](https://i.ibb.co/YXkBpJV/9.jpg)
+
+
+
+
 
 ## Yazının Projesi
 
