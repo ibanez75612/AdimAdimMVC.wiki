@@ -54,6 +54,24 @@ Ekranda gördüğünüz gibi öğeleri denetledim ve **Value ve Text alanı** g�
 
 ## Örnek2 Aynı Örneği Biraz Daha  Controller Tarafında Ağırlıklı Olan Şekilde Yapacağız
 
+Burada da **View** da tanımladığım **SelectList'i** **Controller** tarafında tanımlamış oldum. Yukarıdaki işlemin aynısını burada yaptım tek farkı datayı direkt olarak bağlamam oldu.
+
+![](https://i.ibb.co/g61f9MD/5.jpg)
 
 
+## Viewda Kullanımı
 
+Burada da **ViewBag'e** as diyerek yani **ViewBag** aslında **SelectList'tir** demek istedim. ve diğeri ile aynı işlemleri yapmış oldum.
+
+![](https://i.ibb.co/bPMxrg3/6.jpg)
+
+## Görünümü
+
+İki görünümde aynı gördüğünüz gibi hiç bir fark yok seçim sizin 1. örnekteki gibi veya 2. örnekteki gibi tercihe göre **Dropdown** oluşturabilirsiniz.
+
+![](https://i.ibb.co/WDBHzcP/7.jpg)
+
+
+## Yazının Projesi
+
+[MvcOrnek10DropdownKonusu](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek10DropdownKonusu)
