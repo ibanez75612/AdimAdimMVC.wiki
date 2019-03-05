@@ -1,6 +1,54 @@
 ## Custom Model Nedir ?
-Custom model generic sınıf gibi çalışan aynı zamanda içerisinde istediğimiz farklı türden değişkenleri içerisine koyabildiğimiz bir yapıdır.
+**Custom Model** **Generic Collection** gibi çalışan aynı zamanda içerisinde istediğimiz farklı türden değişkenleri içerisine koyabildiğimiz bir yapıdır.
 
 ## Custom Model Nerelerde Kullanılır ?
 
-Custom Model genel olarak modeldan view'a birden fazla tablo olan içeriği controllerda çekip view'a tek bir şekilde model yoluyla kullanmak için kullanılır. Viewbag büyük verilerde yüksek performanslı çalışmayacağı için Custom model yöntemine yöneliriz.
+**Custom Model** genel olarak modeldan **View'a** birden fazla tablo olan içeriği **Controller** da çekip **View'a** tek bir şekilde **Model** yoluyla kullanmak için kullanılır. **Viewbag** büyük verilerde yüksek performanslı çalışmayacağı için **Custom Model** yöntemine yöneliriz.
+
+Genel olarak bakarsak **Custom Model** ile hayal gücü ve beynimizin yettiği yere kadar değişik yöntemler de kullanabiliriz.
+
+## Daha Önceki Konular Hakkında
+
+Daha önceki konularda **EntityFramework Modeli** oluştururken tabloya göre tipler belirlemişti bizde aynısını kendi kafamıza göre yapacağız.
+
+## Örnek) AppUser Adında Bir Model Oluşturun Ve İçerisine Gerekli Propertyleri Ekleyin
+
+## Nasıl Custom Model Oluşturulur ?
+
+**Projemizde Models klasöründe sağ tıklayıp =>Add =>Class.. a tıklıyoruz.**
+
+![](https://i.ibb.co/bQ8c7Nc/1.jpg)
+
+
+**Class'ı** seçip isim veriyoruz ben **AppUserModel** adında bir _Class_ oluşturdum.  Siz istediğiniz isimi verebilirsiniz genel olarak **Custom Model** yazarsak adının sonuna **Model** ekleriz ki bir daha kullandığımızda anlamamız için önemli.
+
+![](https://i.ibb.co/Fn9Mv7R/2.jpg)
+
+Oluşturuduğumuz **Class'a Property** ekleyip olayı bitireceğiz.
+
+prop tab tab yazarak direkt bizde default bir **Property** oluşturmuş oldu. Bizde kendimize göre değiştirmiş oluyoruz.
+
+![](https://i.ibb.co/HYGHnN4/Custom-Model.gif)
+
+**Home Controller** oluşturdum ve oluşturduğum **modeli** çağırıp **instance** alacağım ancak alırken hata verdi çünkü sınıfı bulamadı **alt + enter** yaptıktan sonra ekran böyle çıktı bu **Model** klasöründen geliyor dedi bende tamam dedim ve artık **instance** alabileceğim bir hale gelmiş oldu. Ve en üstte **using** kısmına **using MvcOrnek11CustomModelKonusu.Models;** eklenmiş oldu.
+
+![](https://i.ibb.co/dP68jCz/1.jpg)
+
+## Instance Alıp Kullanalım
+
+Gördüğünüz gibi sanki **EntityFramework** de nasıl instance alıp veri ekliyorsak burada da her şey aynı.
+
+![](https://i.ibb.co/KqZyXXD/3.jpg)
+
+
+## List Alıp Yukarıdaki Modeli İçerisine Ekleyelim.
+
+List oluşturup tipini **AppUserModel** den aldım. Ve **AppUserModel** tipinde listeoluşturmuş oldum.
+
+![](https://i.ibb.co/Tkh7Gnn/4.jpg)
+
+
+
+## Örnek 2 Model İle Birden Fazla Tabloyu Tek Seferde Sayfada Listelemek
+
+
