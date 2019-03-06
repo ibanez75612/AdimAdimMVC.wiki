@@ -70,7 +70,23 @@ daha sonra oluşturduğum **GetManyTableModel'in** **instance'ını** aldım ve 
 
 ## View 
 
-Viewda modeli çağırırken model klasörün içinde olduğundan `ProjeAdı.Model.ModelAdı` şeklinde ilerlemeliyiz
+Viewda **Modeli** çağırırken **Model** klasörün içinde olduğundan `ProjeAdı.Model.ModelAdı` şeklinde ilerlemeliyiz... 
+Oluşturduğumuz modeli çağırmış olduk.
 
 ![](https://i.ibb.co/BZh9779/7.jpg)
+
+Daha sonra **Modele** attığımız verileri dönerek **foreach** ile bir **html** tablo oluşturup içine basıyoruz 3 tablo eklediğim için hepsini ayrı ayrı **foreachler** ile yazıyorum.
+
+![](https://i.ibb.co/h76GB7t/10.jpg)
+
+## Görünümü 
+
+Gördüğünüz gibi **foreachler** ile dönerek 1 **Modelde** 3 tablo getirerek ekrana bastık ve böylece bu konuyu tamamlamış olduk sadece bu örnekler ile değil de bu konu ile ilgili bir sürü çeşit çeşit örnek yapılabilir. Ben temel olarak anlatmaya çalıştım.
+
+![](https://i.ibb.co/M7qJ7hJ/9.jpg)
+
+
+## Yazının Projesi
+
+[https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek11CustomModelKonusu](MvcOrnek11CustomModelKonusu)
 
