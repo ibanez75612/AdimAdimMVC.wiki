@@ -51,4 +51,26 @@ List oluşturup tipini **AppUserModel** den aldım. Ve **AppUserModel** tipinde 
 
 ## Örnek 2 Model İle Birden Fazla Tabloyu Tek Seferde Sayfada Listelemek
 
+### Northwind database'ini EntityFramework Olarak Ekliyoruz
+
+# Custom Model
+
+GetManyTableModel adında bir class Oluşturuyoruz içerisinde **Property** olarak çekmek istediğim tabloların ismini list olarak yazdım.
+
+![](https://ibb.co/HKWp4qh)
+
+## Action
+
+Daha sonra GetAll adında bir action oluşturdum ve **database'imi default constructor ile instance'ını almış oldum**
+
+daha sonra oluşturduğum **GetManyTableModel'in** **instance'ını** aldım ve database'den gelen sorguları içerisine atıp **Model** olarak **View'a** gönderdim.
+
+![](https://i.ibb.co/LtHt69M/6.jpg)
+
+
+## View 
+
+Viewda modeli çağırırken model klasörün içinde olduğundan `ProjeAdı.Model.ModelAdı` şeklinde ilerlemeliyiz
+
+![](https://i.ibb.co/BZh9779/7.jpg)
 
