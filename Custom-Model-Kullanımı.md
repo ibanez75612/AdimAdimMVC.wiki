@@ -87,6 +87,4 @@ Gördüğünüz gibi **foreachler** ile dönerek 1 **Modelde** 3 tablo getirerek
 
 
 ## Yazının Projesi
-
-[https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek11CustomModelKonusu](MvcOrnek11CustomModelKonusu)
-
+[MvcOrnek11CustomModelKonusu](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek11CustomModelKonusu)
