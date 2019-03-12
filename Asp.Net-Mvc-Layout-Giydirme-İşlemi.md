@@ -21,7 +21,20 @@ Ben bir tane işimizi görecek bir template buldum
 
 ## Layout Page Nasıl Eklenir ?
 
-Yeni bir proje oluşturduğunuzda size otomatik View => Shared klasörünün altında bir adet hazır bir page verir biz kendimize yeni bir layout page açıp onun üzerinden indirdiğimiz template ile birleştirip template'i giydirmiş olacağız.
+Yeni bir proje oluşturduğunuzda size otomatik View => Shared klasörünün altında bir adet hazır bir page verir (herhangi bir **Actiona View** eklediğiniz de oluşturur) biz kendimize yeni bir layout page açıp onun üzerinden indirdiğimiz template ile birleştirip template'i giydirmiş olacağız.
 
 
+
+İlk Olarak View Klasörüne Sağ Tıklıyoruz => Add=> New Item 'a Tıklıyoruz
+
+![](https://i.ibb.co/0fpKrfH/1.png)
+
+
+Daha sonra açılan sayfada ara kısmına layout yazarak aratıyoruz ve **Mvc5LayoutPage'i** seçiyoruz. İsim verebilirsiniz ben **_Template** ismini verdim ve Add tuşuna basarak eklemiş oldum.
+
+![](https://i.ibb.co/PxRxJyR/2.jpg)
+
+Gördüğünüz gibi bize  basit bir html sayfa verdi **@ViewBag.Title** ve **@RenderBody()** bulunuyor `ViewBag.Title` sayfa başlıkları için kullandığımız kısım `@RenderBody()` Tasarımın merkez kısmıdır oluşan **Viewlar** bu kısımın içerisindedir.
+
+![](https://i.ibb.co/mCStTkB/3.jpg)
 
