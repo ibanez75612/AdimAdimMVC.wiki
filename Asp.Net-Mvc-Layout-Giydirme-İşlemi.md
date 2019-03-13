@@ -93,7 +93,7 @@ Aslında işlem bitti diyebiliriz ama şimdi de temanın css ve jslerini attığ
 
 **Home Controllerimizi** oluşturduktan sonra **Index Actionuna** **View** ekleyelim. Bu konuyu gif ile anlattım gördüğünüz gibi çok net bu sefer de oluşturduğumuz sayfayı seçtim boş bırakmadım ve tasarım sorunsuz bir şekilde geldi.
 
-![](https://i.ibb.co/n1HpbD1/layout.gif)
+![](https://i.ibb.co/ZdYtS8T/optimizetlayout.gif)
 
 ## Sayfayı Nasıl Doldururuz ?
 
@@ -103,7 +103,7 @@ Tasarımdaki html kısımları htmlden çekip View'ımızda aynısı gibi kullan
 
 Temanın **index.html'ine** gidip işime yarayan kod parçasını alıp **View'a** atıp düzenleme yaptım ve gördüğünüz gibi orta kısım doldu bu şekilde ilerleyebilirsiniz.
 
-![](https://i.ibb.co/n1HpbD1/layout.gif)
+![](https://i.ibb.co/ct6zjyM/layout2.gif)
 
 ## Yazının Projesi
 [MvcOrnek13LayoutKonusu](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek13LayoutKonusu)
