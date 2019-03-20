@@ -1,4 +1,6 @@
+## Başlangıç
 <Center> Asp.Net Mvc'de Genel Olarak Koleksiyonlar Çok Fazla  Kullanılmaktadır Adım Adım Mvc Konusunda Başlamadan Önce Biraz Koleksiyonlar İle Isınıp Yolumuza Başlıyor Olacağız</Center>
+
 
 ### Kısaca Koleksiyonlardan Bahsedeyim
  C# da koleksiyonlar çıktığından beri Dizi vs kullanım sayısı çok azaldı ve koleksiyonlar gerçekten çok pratik ve kolay bir şekilde iş çözüyor o yüzden ilk konumuz koleksiyonlardan başlıyorum. Buradaki amaç birazcık Entityframework’e biraz da Mvcdeki temp nesne tutarken ki kolaylığın uyumunu sağlamak için koleksiyonlardan başlıyoruz.
