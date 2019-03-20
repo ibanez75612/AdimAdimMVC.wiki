@@ -175,6 +175,6 @@ Burada yapmamız gereken mevzu aynı `where `ile veriyi istenilen id'de olan ver
 
 ![](https://i.ibb.co/NYVG3Bs/singleforeign.gif)
  
-
-[Konun Projesi](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek4EntityFramework)
+## Yazının Projesi
+[MvcOrnek4EntityFramework](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek4EntityFramework)
 
