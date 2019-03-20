@@ -22,7 +22,7 @@ Asp.Net Web Platformunda Çalışmaktadır. Aynı zamanda WebApi gibi yöntemi i
 
 Sürüm Olarak <b>Visual Studio </b>'nun Sürümü Bulunmaktadır <b>Community,Professional</b> ve <b>Enterprise</b>
 
-Community Ücretsiz olduğundan bunu kullanmanızı tavsiye ederim <b>Professional</b> ile çoğu işi yapmaktadır. Bir tek </>CodeLens</b> özelliğini desteklememektedir.
+Community Ücretsiz olduğundan bunu kullanmanızı tavsiye ederim <b>Professional</b> ile çoğu işi yapmaktadır. Bir tek <b>CodeLens</b> özelliğini desteklememektedir.
 
 ## Asp.Net  Bir Programlama Dilimidir Hangi Diller İle Çalışır ?
 Asp.net bir teknolojidir bir programlama dili değildir ve <b>C#</b> veya <b>Vb.Net</b> ile (<b>Backend</b>'i) yazılır. <b>Html Css Js</b> ile (<b>Tasarım</b>kısmı )desteklenir.
