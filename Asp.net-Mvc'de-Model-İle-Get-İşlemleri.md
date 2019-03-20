@@ -74,3 +74,7 @@ daha sonrasında` @Model.CategoryName` şeklinde veriyi çektim burada <b> forea
 ## Kısa Özet
 
 Bu konuda  <b>Controller</b> da aldığımız büyük dataları <b>View'ın </b> parametresine atıp model şeklinde çekmeyi öğrendik çoklu gelen datalarda </b>List<Tablo adı></b> şeklinde tekli gelen datalarda sadece tablo adının modelini çağırarak çekmiş olduk.
+
+## Yazının Projesi
+
+[MvcOrnek7GetKonusu](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek7GetKonusu)
