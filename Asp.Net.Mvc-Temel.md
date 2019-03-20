@@ -15,7 +15,7 @@ Web sitelerine ilk olarak girdiğinizde beyaz bir sayfa beklersiniz ve o beyaz s
 Öncelikle ASP ’nin açılımı Active Server Page olarak isimlendirilir. Açılımından da anlaşılacağı üzere, server taraflı bir web geliştirme teknolojisidir. Microsoft tarafından geliştirilmektedir. ASP.Net ile sadece Html tabanlı statik sayfalar değil, dinamik web sayfaları da oluşturabiliriz. 
 
 ## Asp.Net Hangi Platformlarda Çalışır ?
-Asp.Net Web Platformunda Çalışmaktadır. 
+Asp.Net Web Platformunda Çalışmaktadır. Aynı zamanda WebApi gibi yöntemi ile mobil cihazlara api yazılıp o platformda da json dosyaları **Parse** edilerek kullanılabilir. 
 
 ## Asp.Net Hangi Geliştirme Platformunda Geliştirilir.
 <b>Visual Studio </b> 2010 ve üstü - Son Sürüm Olan 2017 Tavsiye Edilir.
@@ -152,10 +152,11 @@ Gördüğünüz gibi açıldı ve hazır bir <b>template</b> var bunu  projeyi o
 
 İşaretlediğim kısma <b>Controller</b>: çift tırnaklı kısma "Controller Adı" <b>Action</b>: çift  tırnaklı kısma "Action Adı" yazarsanız açılış sayfanız o belirlediğiniz sayfa olur. 
 
+## Yazının Projesi 
+
+[MvcGiris](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcGiris)
 
 ## Kaynakça:
-
-
 
 https://webmaster.kitchen/nedir-bu-asp-net/
 
