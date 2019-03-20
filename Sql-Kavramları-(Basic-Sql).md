@@ -1,4 +1,4 @@
-### Adım Adım Mvc Serihi Hakkında 
+### Adım Adım Mvc Serisi Hakkında 
 Bu Bölümümüzde Öncelikle Asp.Net Mvc’ye geçmeden önce T-Sql Ve Database Kavramından Biraz Bahsedeceğim Burada ne çok ileri nede çok basic şeyler göreceğiz internette bir çok eğitim var ben genel olarak bizim işime yarayan şeyleri yazacağım çok detay arıyorsanız veya anlamadıysanız konu başlığı ile google'da ararsanız milyonlarca örnekler var ben sadece fikrinizin olmasını istediğimden seriye bu konuyu da eklemiş oldum.
 
 ### Sql Nedir ?
