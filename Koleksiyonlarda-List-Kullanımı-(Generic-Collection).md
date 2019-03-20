@@ -132,3 +132,8 @@ Any Where ile sorgu yapıldıktan sonra eğer bir kayıt döndürüyorsa true ya
 
 ![ekran çıktısı](https://i.ibb.co/0qm6X4T/19.jpg)
 
+
+
+## Yazının Projesi
+
+[KoleksiyonList](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/KoleksiyonList)
