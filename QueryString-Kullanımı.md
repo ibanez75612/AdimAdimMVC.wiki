@@ -84,11 +84,13 @@ Gördüğünüz gibi tekrardan parametre bulunamadı dedi if'e takılmış oldu 
 
 Parametreyi elimle verdim  ve   &  ile ikinci Parametreyi de ekledim  
 
-
-## Bu konuyu burada bitirmiş olduk. :)
-
-
 Kaynakça
 
 http://www.csharpnedir.com/articles/read/?id=784&title=QueryString%20Kavram%C4%B1
+
+
+## Yazının Projesi
+
+[MvcOrnek3QueryString](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek3QueryString)
+
 
