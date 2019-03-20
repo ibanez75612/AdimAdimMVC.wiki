@@ -63,6 +63,6 @@ Cookie temizleme mantığı çok basittir request ettiğiniz cookie'ye Expires s
 
 ![](https://i.ibb.co/Gk5tnmr/5.jpg)
 
-## Konu Projesi
+## Yazının Projesi
 
 [MvcOrnek8CookieKonusu](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek8CookieKonusu)
