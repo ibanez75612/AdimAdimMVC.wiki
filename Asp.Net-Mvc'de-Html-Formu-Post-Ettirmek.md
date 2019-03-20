@@ -104,5 +104,7 @@ burada gördüğünüz gibi <b>inputtan Name'e </b>verilen isimleri parametrede 
 Ayrıca sayfa bir yere yönlendirdi oda çalışmadı yönlendirme işlemini yapan  `return RedirectToAction("Index","Home");`
 Home Controllerin Index Action'una Gitti. bizde olmadığı içinde o indexin  <b> View'ı </b> hata vermiş oldu. boş bıraktığımızda <b>required'ın boş alandaki kısımıda hata verdiğini gördünüz  </b>  benim bilgisayarım İngilizce olduğu için hata İngilizce patladı :)
 
+## Konun Projesi
 
+[MvcOrnek5PostKonusu](https://github.com/furk4nyuksel/AdimAdimMVC/tree/master/MvcOrnek5PostKonusu)
 
