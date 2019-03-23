@@ -39,29 +39,29 @@ Daha önemlisi html'de post ederken bir textbox'un değerini almak istersek o te
 
 ## Dikkat Edilmesi Gereken Konular
 
-Öncelikle Html de <b>input text</b> alanlarını yaparken bunlara <b>Name<b> vermeliyiz o nameleri action parametresinde çekeceğiz ve kullanacağız. 
+Öncelikle Html de <b>input text</b> alanlarını yaparken bunlara <b>Name<b> vermeliyiz o nameleri Action parametresinde çekeceğiz ve kullanacağız. 
 
-Diğer bir husus post ederken form taginin eklemeyi unutmayın biz Mvcnin Helperları ile @Html.BeginForm şeklinde yazıyoruz bunu yazmazsak form hiç bir şekilde </b>action</b>'a gitmez dolaşıp dururuz :)
+Diğer bir husus post ederken form taginin eklemeyi unutmayın biz Mvcnin Helperları ile @Html.BeginForm şeklinde yazıyoruz bunu yazmazsak form hiç bir şekilde </b>Action</b>'a gitmez dolaşıp dururuz :)
 
-## Modelimi Oluşturdum 
+### Modelimi Oluşturdum 
 
 ![](https://ibb.co/x8TwcYr)
 
 
 ## Şimdi Bir Controller Ve İçerisinde Action Oluşturacağım
 
-Unutmadan Post işlemi için bize 2 adet  <b>action</b> gerekiyor  sebebi 1.Action kullanıcıya <b>View</b>'i yani  görüntüyü gösterecek 2.Action ise <b>Post</b> için kullanılacak.
+Unutmadan Post işlemi için bize 2 adet  <b>Action</b> gerekiyor  sebebi 1.Action kullanıcıya <b>View</b>'i yani  görüntüyü gösterecek 2.Action ise <b>Post</b> için kullanılacak.
 
 ![](https://i.ibb.co/ZzBy9ZL/2.jpg)
 
-Şimdi burada  gördüğünüz gibi view döndüren bir Register <b>actionu</b> açtım. Ona bir de <b>view</b> açacağım.
+Şimdi burada  gördüğünüz gibi view döndüren bir Register <b>Actionu</b> açtım. Ona bir de <b>view</b> açacağım.
 
 <b>View'a </b> geldiğimde bir html tasarımı oluşturacağım bunu da <b>bootstrap</b>'ın yardımı ile hızlı bir şekilde hem güzel bir görüntü yakalayarak yapacağız.
 
 
 ![](https://i.ibb.co/zm3Xt2p/3.jpg)
 
-Gördüğünüz gibi klasik html bilgim ile bootsrap'ın classlarını kullandım burada dikkat etmeniz gereken şey textboxların <b>namelerini </b> kesinlikle vermeyi unutmuyoruz bu nameleri vermezsek actionda formda yazdığınız şeyi yakalayamazsınız null gelir. 
+Gördüğünüz gibi klasik html bilgim ile bootsrap'ın classlarını kullandım burada dikkat etmeniz gereken şey textboxların <b>namelerini </b> kesinlikle vermeyi unutmuyoruz bu nameleri vermezsek <b>action</b> da formda yazdığınız şeyi yakalayamazsınız null gelir. 
 
 Ayrıca <b>required</b> kullanma sebebim eğer boş geçilmesini istemediğim bir  alansa izin vermiyor butona basınca kullanıcı lütfen bu alanı doldurun tarzından yazı çıkıyor.
 
@@ -70,19 +70,19 @@ Son olarak butonun <b>type'ı submit </b> olmalı <b>submit</b> olmazsa o buton 
 
 ![](https://i.ibb.co/8PSfGPy/4.jpg)
 
-Gördüğünüz üzere tasarımımız ortaya çıktı boostrap sayesinde gayet şık bir görüntü elde ettik hiçte bir şey yapamdık zaten default tasarımda boostrap hazır geldiği için biz bir şey yapmadan sadece kütüphaneleri çağırıp kullandık.
+Gördüğünüz üzere tasarımımız ortaya çıktı boostrap sayesinde gayet şık bir görüntü elde ettik hiçte bir şey yapmadık zaten default tasarımda boostrap hazır geldiği için biz bir şey yapmadan sadece kütüphaneleri çağırıp kullandık.
 
 ## Şimdi Post Actionumuzu Yazalım 
 
 ![](https://i.ibb.co/v1rGjV9/5.jpg)   
 Gördüğünüz gibi <b>Post Actionu'nuna</b> parametre verdim oda  <b>inputlar daki textbox'un  nameleri </b> bunları birazdan kullanıp database'e kaydedeceğiz.
 
-Burada <b>Post Actionu'nu</b>  açmadan önce ilk <b>action'ın </b> hemen üstüne <b>[HttpGet]</b> ekliyorum bunun sebebi şimdi açacağım <b>Post Action'u</b> ile aynı isimde koyacağım için post metodumun başına <b>[HttpPost]</b> 'u ekliyorum. Eğer   <b>[HttpGet]</b> ve   <b>[HttpPost]</b> 'u eklemeseydim site açılırken hata verecekti çünkü ikiside aynı hangi <b>actiona </b> gireyim gibi bir şey diyecekti.
+Burada <b>Post Actionu'nu</b>  açmadan önce ilk <b>Action'ın </b> hemen üstüne <b>[HttpGet]</b> ekliyorum bunun sebebi şimdi açacağım <b>Post Action'u</b> ile aynı isimde koyacağım için post metodumun başına <b>[HttpPost]</b> 'u ekliyorum. Eğer   <b>[HttpGet]</b> ve   <b>[HttpPost]</b> 'u eklemeseydim site açılırken hata verecekti çünkü ikiside aynı hangi <b>actiona </b> gireyim gibi bir şey diyecekti.
 
 
 ![](https://i.ibb.co/5cjPCNh/6.jpg)
 
-Gördüğünüz gibi <b>EntityFramework</b> ile kaydetme işlemini yazdım inputtdaki verileri parametre olarak aldım <b> şimdi tekrardan html kısma gelip formu action'a bağlayacağız. </b>
+Gördüğünüz gibi <b>EntityFramework</b> ile kaydetme işlemini yazdım inputtdaki verileri parametre olarak aldım <b> şimdi tekrardan html kısma gelip formu <b>Action<b>'a bağlayacağız. </b>
 
 
 ![](https://i.ibb.co/yF246NY/post.gif)
@@ -102,7 +102,7 @@ buarada her <b> Html helper</b> kullanırken using kullanılmaz <b>using </b>iş
 burada gördüğünüz gibi <b>inputtan Name'e </b>verilen isimleri parametrede string olarak çağırınca textboxa yazdığımız veriler gelmiş oluyor.
 
 Ayrıca sayfa bir yere yönlendirdi oda çalışmadı yönlendirme işlemini yapan  `return RedirectToAction("Index","Home");`
-Home Controllerin Index Action'una Gitti. bizde olmadığı içinde o indexin  <b> View'ı </b> hata vermiş oldu. boş bıraktığımızda <b>required'ın boş alandaki kısımıda hata verdiğini gördünüz  </b>  benim bilgisayarım İngilizce olduğu için hata İngilizce patladı :)
+Home Controllerin Index <b>Action<b>'una Gitti. bizde olmadığı içinde o indexin  <b> View'ı </b> hata vermiş oldu. boş bıraktığımızda <b>required'ın boş alandaki kısımıda hata verdiğini gördünüz  </b>  benim bilgisayarım İngilizce olduğu için hata İngilizce patladı :)
 
 ## Konun Projesi
 
