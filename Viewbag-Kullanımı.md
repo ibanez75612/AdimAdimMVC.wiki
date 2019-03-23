@@ -4,7 +4,7 @@
 
 ## Viewbag Ne İşe Yarar ?
 
-<b>Viewbag</b> <b>Controller</b>'dan <b>View</b>'a veri gönderme işi yapar ancak bu olayı aynı <b>Action </b> üzerinde yapar.
+<b>Viewbag</b> <b>Controller</b>'dan <b>View</b>'a veri gönderme işi yapar ancak bu olayı aynı <b>Action </b> ve <b>View</b> üzerinde yapar.
 
 ## Viewbag Hangi Senaryolarda Kullanılır ?
 
