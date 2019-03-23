@@ -1,6 +1,6 @@
 ## Layout Nedir ?
 
-Layout projemiz boyunca kullanacağımız ekran tasarımlarının olduğu ana çerçeve kısmına denir. Temanın ana bölümleri alınarak projeye dahil edilir ve sonraki gerekli kısımlar parça parça sayfadaki ** View'a** göre eklenir.
+Layout projemiz boyunca kullanacağımız ekran tasarımlarının olduğu ana çerçeve kısmına denir. Temanın ana bölümleri alınarak projeye dahil edilir ve sonraki gerekli kısımlar parça parça sayfadaki **View'a** göre eklenir.
 
 
 ## Layout Ne İşe Yarar ?
@@ -54,7 +54,7 @@ Sileceğim  ve düzenleyeceğim kısımları buldum
 
 İç kısımlarını sildim ve container içerisine RenderBody() burası diye bir  yorum satırı bıraktım.
 
-https://i.ibb.co/JyRT9zf/6.jpg
+![](https://i.ibb.co/JyRT9zf/6.jpg)
 
 Bulduğumuz tema da footer sabit olmadığından boşluk olmadığı için yukarı çıkmış bu çok büyük bir sıkıntı değil sayfalarımızda tasarım olacağı için o satır ekleme yaptıkça aşağı inecek ve düzgün gözükecektir.
 
