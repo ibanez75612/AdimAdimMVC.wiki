@@ -21,7 +21,7 @@ Ayrıca Session Viewlarda @ ile çağırılı kullanılabilir.
 
 Session Objectir her türlü veriyi içerisine alır 
 
-Session aynı <b>Viewbag</b> gibi dinamiktir.  ancak <b>Viewbag</b> sadece olduğu <b>action da</b< çalışır.
+Session aynı <b>Viewbag</b> gibi dinamiktir.  ancak <b>Viewbag</b> sadece olduğu <b>Action</b>'da çalışır.
 
 <b> Session Tüm Controller Ve  Actionlarda Çalışır. </b>
 
@@ -38,7 +38,7 @@ Session aynı <b>Viewbag</b> gibi dinamiktir.  ancak <b>Viewbag</b> sadece oldu�
 
 ![](https://i.ibb.co/pLW88cf/1.png)
 
-Burada gördüğünüz parametre olarak  gibi ilk başta isim verdim ikinci kısımda ise  <b>Object degişken </b> istiyor. Tüm değişkenler object olduğundan herşeyi içerisine atabilirsiniz. 
+Burada gördüğünüz parametre olarak  gibi ilk başta isim verdim ikinci kısımda ise  <b>Object degişken </b> istiyor. Tüm değişkenler object olduğundan her şeyi içerisine atabilirsiniz. 
 
 Parametrelerini gösterdim <b>string</b> bir isim istiyor ve  <b>object bir value</b> istiyor
 
@@ -75,11 +75,11 @@ Html tasarımı yapmak için <b>View</b> döndüren <b>action'umu </b> açtım.
 
 ![](https://i.ibb.co/9nnynKz/5.png)
 
-Bootstrap ile güzel bir html tasarım oluşturduk ancak buton click yapınca çalışmayacak <b> Post Actionu'nu </b< yazdıktan sonra Html'e dönüp <b<Post Edeceği Actionu Ve Controlleri ekleyeceğiz. <b>
+Bootstrap ile güzel bir html tasarım oluşturduk ancak buton click yapınca çalışmayacak <b> Post Actionu'nu </b> yazdıktan sonra Html'e dönüp <b<Post Edeceği Actionu Ve Controlleri ekleyeceğiz. <b>
 
 ![](https://i.ibb.co/2jJNN2Q/6.png)
 
-Tekrar entitynin İnstances'ını alıp bir sorgu yazdım parametreden kullanıcı adı ve şifreyi alıp tablo ile karşılaştırdım eğer sorgudan kayıt dönüyorsa onu <b>Session'a </b> attım. Eğer kullanıcı adı ve şifre eşleşemez ise hata vermesi için <b>View da</b> göstermek için <b> Viewbag'e </b> hatayı yazdım.
+Tekrar Entitynin İnstances'ını alıp bir sorgu yazdım parametreden kullanıcı adı ve şifreyi alıp tablo ile karşılaştırdım eğer sorgudan kayıt dönüyorsa onu <b>Session'a </b> attım. Eğer kullanıcı adı ve şifre eşleşemez ise hata vermesi için <b>View da</b> göstermek için <b> Viewbag'e </b> hatayı yazdım.
 
 <b> Şimdi View'a dönüp orada da  Viewbag'i  ve post edeceğim form'u ekleyeceğim </b>
 
@@ -87,7 +87,7 @@ Tekrar entitynin İnstances'ını alıp bir sorgu yazdım parametreden kullanıc
 
 gördüğünüz gibi  <b> Viewbag'i </b> kontrol ettim var ise ekrana yazdırdım
 
-sonrasında <b> formu Post actionuna bağladım </b>
+sonrasında <b> formu Post Actionuna bağladım </b>
 
 ### Şimdi birde Layouta Session bilgisini ekleyelim
 
@@ -100,7 +100,7 @@ Eğer kullanıcı giriş yapmadıysa giriş yap yaptıysa ise hoş geldin şekli
 
 ![](https://i.ibb.co/VxjR9zv/9.png)
 
-Layoutta Application Name'den sonra gördüğünüz gibi bir  if açtım <b>Session </b> varsa eğer bu kişinin login olduğunu bildigimizden bir adet appuser nesnesi oluşturuyoruz bu appuser ne derseniz model tablomuzun adında bir class oluşturdu ve bu model olduğu için bunu alıyoruz <b>Session </b> ile <b>cast </b> ediyoruz <b>cast </b>  etmezsek sessionu önceki örnekteki gibi çağırırsak çalışmaz çünkü model'da birden fazla veri olduğu için onu decrypt edemez o yüzden Appuser'e <b>cast </b>  ettim ve daha sonra  `<h3>@user.UserName</h3>` ile veriyi çekmiş oldum.
+Layoutta Application Name'den sonra gördüğünüz gibi bir  if açtım <b>Session </b> varsa eğer bu kişinin login olduğunu bildigimizden bir adet appuser nesnesi oluşturuyoruz bu appuser ne derseniz model tablomuzun adında bir class oluşturdu ve bu model olduğu için bunu alıyoruz <b>Session </b> ile <b>cast </b> ediyoruz <b>cast </b>  etmezsek sessionu önceki örnekteki gibi çağırırsak çalışmaz çünkü model'da birden fazla veri olduğu için onu decrypt edemez o yüzden Appuser'e <b>Cast </b>  ettim ve daha sonra  `<h3>@user.UserName</h3>` ile veriyi çekmiş oldum.
 
 
  ![](https://i.ibb.co/51hd1pX/session.gif)
