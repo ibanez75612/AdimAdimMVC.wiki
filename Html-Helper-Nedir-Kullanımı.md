@@ -1,6 +1,6 @@
 ## Html Helper Nedir ?
 
-Html helper Backend Developerların işlerini kolaylaştırmak için html'e fazla el sürülmemesi için tasarlanmıştır c# kodu yazar gibi @ ile @html. şeklinde razor syntaxında çağırmış oluyoruz ve böylece fazlasıyla html yazmaktan kurtuluyoruz.
+Html helper Backend Developerların işlerini kolaylaştırmak için html'e fazla el sürülmemesi için tasarlanmıştır C# kodu yazar gibi **@** ile **@html.** şeklinde razor syntaxında çağırmış oluyoruz ve böylece fazlasıyla html yazmaktan kurtuluyoruz.
 
 ## Html Helper Nerelerde Kullanılır ?
 
@@ -47,9 +47,8 @@ o yüzden burada `@Url.Action kullanarak olayı çözeceğiz`
 
 Html.ActionLink htmldeki <a hreft> tagının bir bir kopyasıdır.
 
-ilk olarak html halini yazdım class olarak buton classı verdim ki görünümü buton gibi olsun diye
-
-daha sonrasında ise razor syntaxlı olanı yazdım orada ilk kısma <a>Linke Git</a> şeklinde gözükecek olan text'i verdim daha sonrasında gideceği action ve gideceği controller daha sonrada html attribute verdim yani class'ı eklemiş oldum.
+İlk olarak html halini yazdım class olarak buton classı verdim ki görünümü buton gibi olsun diye
+Daha sonrasında ise razor syntaxlı olanı yazdım orada ilk kısma <a>Linke Git</a> şeklinde gözükecek olan text'i verdim ve gideceği **Action** ve gideceği **Controller**'i daha sonra da html attribute verdim yani class'ı eklemiş oldum.
 
 ![](https://i.ibb.co/98M87cM/6.jpg)
 
@@ -57,21 +56,21 @@ daha sonrasında ise razor syntaxlı olanı yazdım orada ilk kısma <a>Linke Gi
 
 ## Action Tarafı
 
-Burada  birden fazla kullanmak istersen ne yapacağımızı göreceğiz örnek olarak bir tane SelectListİtem göstereceğim oda dropdown gibi düşünün text ve value değeri tutuyor bizde bunu list şeklide oluşturduk daha sonra for ile 500 kere döndüm daha sonrasında ise model'e göndermiş oldum.
+Burada  birden fazla kullanmak istersen ne yapacağımızı göreceğiz örnek olarak bir tane SelectListİtem göstereceğim oda dropdown gibi düşünün text ve value değeri tutuyor bizde bunu **List** şeklide oluşturduk daha sonra for ile 500 kere döndüm daha sonrasında ise model'e göndermiş oldum.
 
-bir action daha oluşturdum list item'da olan value kolonları onun id parametresine Html.ActionLink ile Yönlenecek.
+Bir **Action** daha oluşturdum **List** item'da olan value kolonları onun id parametresine Html.ActionLink ile yönlenecek.
 
 ![](https://i.ibb.co/9pmH86M/7.jpg)
 
 ## View Tarafı 
 
-Veriyi model olarak attığım için model ile çekiyorum ve list olarak selectlistitem tipinden alıyorum  daha sonra foreach ile modeli dönüyorum ve HtmlActionLinki oluşturuyorum adını modelden gelen text'i verdim ve daha sonra yukarıdaki açtığım GetData actionuna bağladım ve controlleride bağlamış oldum daha sonrasında ise parametre olarak id aldığı için id=item.value dedim daha sonrasında html attribute olarak buton class'ını vermiş oldum
+Veriyi model olarak attığım için model ile çekiyorum ve **List** olarak **SelectListItem** tipinden alıyorum  daha sonra foreach ile modeli dönüyorum ve HtmlActionLinki oluşturuyorum adını modelden gelen text'i verdim ve daha sonra yukarıdaki açtığım GetData **Action**'una bağladım ve controlleride bağlamış oldum daha sonrasında ise parametre olarak id aldığı için id=item.value dedim daha sonrasında html attribute olarak buton class'ını vermiş oldum
 
 ![](https://i.ibb.co/xzP2myN/8.jpg)
 
 ## Görünümü 
 
-gördüğünüz gibi tıklayınca GetData actionuna gidecek ama ben onun view'ını yapmadım projenin linki alt kısımdadır.  
+Gördüğünüz gibi tıklayınca GetData actionuna gidecek ama ben onun **View**'ını yapmadım projenin linki alt kısımdadır.  
 
 ![](https://i.ibb.co/YXkBpJV/9.jpg)
 
