@@ -96,7 +96,7 @@ DefaultController Olarak bir text alanı geldi bu sondaki  <b>Controller</b> ism
 ![](https://i.ibb.co/7gQz3cR/5.jpg)
 
 Gördüğünüz gibi içerisinde <b>Index Action</b>'u var ve <b>Constructor</b>  <b>View</b> döndürüyor.
-Şimdi <b>Index Action</b>'u  geldi ama bir <b>View</b>'ı yok yani şuanda projeyi derler isek hiç bir şey açılmayacak ve çalışmayacak o yüzden bir adet view oluşturmamız gerekioyr
+Şimdi <b>Index Action</b>'u  geldi ama bir <b>View</b>'ı yok yani şuanda projeyi derler isek hiç bir şey açılmayacak ve çalışmayacak o yüzden bir adet <b>View</b> boluşturmamız gerekiyor.
 
  ![](https://i.ibb.co/Bn3K0pS/6.jpg)
 Action'ın başlangıcına sağ tıklayarak <b>Add View</b>'a tıklıyoruz 
@@ -115,7 +115,7 @@ Sonrasında <b>Use a Layout Page</b> kısmı otomatik tıklı geliyor onuda elle
 
 ![](https://i.ibb.co/1fYfzcH/8.jpg)
 
-Gördüğünüz gibi html sayfa açıldı View'a gelmiş olduk ve burada C# kodu yazabiliriz şuanda şuanda bir derleyip sayfamızı görelim.
+Gördüğünüz gibi html sayfa açıldı <b>View</b>'a gelmiş olduk ve burada C# kodu yazabiliriz şuanda şuanda bir derleyip sayfamızı görelim.
 
 ![](https://i.ibb.co/YttpDTv/9.jpg)
 
