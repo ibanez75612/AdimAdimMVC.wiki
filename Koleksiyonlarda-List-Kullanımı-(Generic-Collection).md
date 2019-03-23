@@ -42,7 +42,7 @@ Kod:
 
 **Kısa Açıklaması**:
 İlk olarak değişkeni tanımladım (İnstance Aldım).
-For ile 10 kere döndüm ve listeme Add() diye Guid() ile ekleme yaptım.
+For ile 10 kere döndüm ve listeme Add()'in içerisine Guid() ile ekleme yaptım.
 
 ## Ekran Çıktısı
 ![ekran görüntüsü](https://i.ibb.co/vYx0JGq/4.jpg)
@@ -54,12 +54,12 @@ For ile 10 kere döndüm ve listeme Add() diye Guid() ile ekleme yaptım.
 
 **Burada "Count()"  ve  "Sum()" Metodunu Kullanacağız.**
 **Sql Bilen Arkadaşlar Buraları Çok İyi Anlayacaktır.
-Bilmiyor İsenizde Sql Mantığını Kavramış Olacaksınız**
+Bilmiyor İseniz de Sql Mantığını Kavramış Olacaksınız**
 Görüldüğü Şekilde 
 * İnteger türünde list oluşturdum random sayı üretmek için bir değişken tanımladım
 * Foreach ile dönüp sayıları ekrana yazdırdım daha sonrada 
 * Listenin adı ve Count yazıp sayısını aldım 
-* Burada "Lambda"'yı Göreceğiz sakın korkmayın objeleri tek tek döndüre döndüre yazmak yeri lambda bu yöntem ile içerisinde dönerek sayıları toplayacak ve sayılar toplanıp sonuç yazılacak
+* Burada  toplama ve sayma işlemi yaparken "Lambda"'yı göreceğiz sakın korkmayın objeleri tek tek döndüre döndüre yazmak yerine sum içerisinde lambda ile  (s=>s) yazarak  sayıları toplayacak ve sayılar toplanıp sonuçları ekrana verecektir.
 **Lambdayı Bir Çok Yerde Kullanmış Olacağız**
 ## Kod
 ![Count Sum Kullanımı](https://i.ibb.co/RCzfHZt/5.jpg)
@@ -74,7 +74,7 @@ Görüldüğü Şekilde
 
 
 Bu Senaryoda <b> "Where()" </b> ,  <b> "Contains"'i </b> ve <b>  "ToList()" </b>'i Öğreneceğiz 
-Where genelde Sql'de kullanılır ve yazdığınız filtreleme işlemine göre size data getirir
+Where genelde Sql'de kullanılır ve yazdığınız filtreleme işlemine göre size data getirir.
 Burada da aynı işi yapacak
 Contains ise Sql'de Like ile Aynı işi yapar içinde geçenleri arar
 
@@ -105,12 +105,12 @@ Take kaç tane eleman alacağı söylenirse o kadar elemanı getirir. Take(30) d
 ***
 
 
-## Örnek5:Bir adet String Liste Oluşturup İçersine 2 adet eleman ekleyin ve elemanların içerisinde Tht Geçiyormu Diye Arayın eğer geçiyorsa ekrana Tht Geçiyor yazsın geçmiyorsa Tht geçmiyor yazsın
+## Örnek5:Bir adet String Liste Oluşturup İçersine 2 adet eleman ekleyin ve elemanların içerisinde "Tht" Geçiyormu Diye Arayın eğer geçiyorsa ekrana "Tht Geçiyor" yazsın geçmiyorsa "Tht geçmiyor" yazsın
 
 Kullanacağımız Metod "Any()"
 Any Where ile sorgu yapıldıktan sonra eğer bir kayıt döndürüyorsa true yada false döndürür kayıt dönüyorsa  "true" dönmüyorsa "false" döndürür
  
-<b>Ayrıca liste oluştururken İnstande parantezinden sonra süslü parantez {} ile virgül virgül giderek de eleman ekleyebiliriz. </b>
+<b>Ayrıca liste oluştururken İnstance parantezinden sonra süslü parantez {} ile virgül virgül giderek de eleman ekleyebiliriz. </b>
 örnek <b> {“Tht”,”ibanez75612”} </b>
 
 ## Kod
