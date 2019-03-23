@@ -15,7 +15,7 @@ Daha önceki konularda **EntityFramework Modeli** oluştururken tabloya göre ti
 
 ## Nasıl Custom Model Oluşturulur ?
 
-**Projemizde Models klasöründe sağ tıklayıp =>Add =>Class.. a tıklıyoruz.**
+**Projemizde Models klasöründe sağ tıklayıp =>Add =>Class..'a tıklıyoruz.**
 
 ![](https://i.ibb.co/bQ8c7Nc/1.jpg)
 
@@ -26,7 +26,7 @@ Daha önceki konularda **EntityFramework Modeli** oluştururken tabloya göre ti
 
 Oluşturuduğumuz **Class'a Property** ekleyip olayı bitireceğiz.
 
-prop tab tab yazarak direkt bizde default bir **Property** oluşturmuş oldu. Bizde kendimize göre değiştirmiş oluyoruz.
+**prop** tab tab yazarak direkt bizde default bir **Property** oluşturmuş oldu. Bizde kendimize göre değiştirmiş oluyoruz.
 
 ![](https://i.ibb.co/HYGHnN4/Custom-Model.gif)
 
@@ -61,7 +61,7 @@ GetManyTableModel adında bir class Oluşturuyoruz içerisinde **Property** olar
 
 ## Action
 
-Daha sonra GetAll adında bir action oluşturdum ve **database'imi default constructor ile instance'ını almış oldum**
+Daha sonra GetAll adında bir action oluşturdum ve **database'imi Default Constructor ile instance'ını almış oldum**
 
 daha sonra oluşturduğum **GetManyTableModel'in** **instance'ını** aldım ve database'den gelen sorguları içerisine atıp **Model** olarak **View'a** gönderdim.
 
@@ -81,7 +81,7 @@ Daha sonra **Modele** attığımız verileri dönerek **foreach** ile bir **html
 
 ## Görünümü 
 
-Gördüğünüz gibi **foreachler** ile dönerek 1 **Modelde** 3 tablo getirerek ekrana bastık ve böylece bu konuyu tamamlamış olduk sadece bu örnekler ile değil de bu konu ile ilgili bir sürü çeşit çeşit örnek yapılabilir. Ben temel olarak anlatmaya çalıştım.
+Gördüğünüz gibi **foreachler** ile dönerek 1 **Model** de 3 tablo getirerek ekrana bastık ve böylece bu konuyu tamamlamış olduk sadece bu örnekler ile değil de bu konu ile ilgili bir sürü çeşit çeşit örnek yapılabilir. Ben temel olarak anlatmaya çalıştım.
 
 ![](https://i.ibb.co/M7qJ7hJ/9.jpg)
 
