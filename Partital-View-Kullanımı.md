@@ -4,7 +4,7 @@ Layouta bağlı olmayan sadece düz html olan bir **View** düşünün ve o **Vi
 
 ## Partital View Mantıksal Olarak Nasıl Çalışır ?
 
-Controller Action biçimi  Normal **View** ile aynıdır tek farkı *View** oluştururken bu parçalı **Viewdır** olan seçeneği seçmeniz ve **return View()** değilde **return PartitialView()** şeklide döndürmeniz gerekmektedir. **Partital View'de** Title Layout gibi şeyler bulunmaz zaten bulunursa bir anlamı kalmış olmuyor.
+Controller Action biçimi  Normal **View** ile aynıdır tek farkı *View** oluştururken bu ** Partital Viewdır** olan seçeneği seçmeniz ve **return View()** değilde **return PartitialView()** şeklide döndürmeniz gerekmektedir. **Partital View'de** Title Layout gibi şeyler bulunmaz zaten bulunursa bir anlamı kalmış olmuyor.
 
 
 ## Partital View Kullanımı 
@@ -17,11 +17,11 @@ Layoutumuzun her sayfasında kategorilerin gözükmesini istiyorsak bunu **Parti
 
 ## Örnek) Northwind Databaseden Kategori Tablosunu Çekip Partital View Olarak Göstereceğiz
 
-EntityFramework Modeli oluşturup Instance Aldık.
+**EntityFramework** Modeli oluşturup **Instance** Aldık.
 
 ![](https://i.ibb.co/vdCJ5tp/2.jpg)
 
-PartitalCategory adında bir **Action**  oluşturdum ve Action'u PartitalViewResult olarak yazdım hem **Partital View** olarak yazdım ve dönerken de **View** değilde **Partital View** olarak döndürdüm. Ve Veriyi View'a yazar gibi databaseden Kategorileri Liste halince çekerek içerisine attım.
+PartitalCategory adında bir **Action**  oluşturdum ve **Action**'u **PartitalViewResult** olarak yazdım hem **Partital View** olarak yazdım ve dönerken de **View** değilde **Partital View** olarak döndürdüm. Ve Veriyi View'a yazar gibi databaseden Kategorileri Liste halince çekerek içerisine attım.
 
 ![](https://i.ibb.co/0Br6DfB/3.jpg)
 
@@ -39,19 +39,19 @@ Gördüğünüz gibi **Html Action** link koydum ama basınca **Home Index'e** g
 
 ## Html Action Nedir ?
 
-**Html Action**  yazdığınız **Partital Viewleri** çağırmak için kullanılır. İçerisinde **Parametre olarak ActionAdı Ve ControllerAdı** alır.
+**Html Action**  yazdığınız **Partital Viewleri** çağırmak için kullanılır. İçerisinde **Parametre olarak Action Adı Ve Controller Adı** alır.
 
 ***
 
 
-Şimdi Partial View'i Layout'a uygun bir yere yerleştirdim ve aynı zamanda** Home Index Actionuna** da **Html Action** İle eklemiş olduk.
+Şimdi Partial View'i Layout'a uygun bir yere yerleştirdim ve aynı zamanda **Home Index Actionun'a** da **Html Action** İle eklemiş olduk.
 
 ![](https://i.ibb.co/b77K7N1/partital2.gif)
 
 
 ## Ekran Çıktısı
 
-Partital View'i hem Layout'a hem de Index Actionuna ekleyince sonuç bu şekilde oldu.
+**Partital View**'i hem Layout'a hem de **Index Actionu'na** ekleyince sonuç bu şekilde oldu.
 
 ![](https://i.ibb.co/6B9WRJ2/5.jpg)
 
