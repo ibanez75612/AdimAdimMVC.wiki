@@ -4,9 +4,9 @@ Get işlemi herhangi bir Database veya veri kaynağından alınan verilerin okum
 
 ## Asp.Net Mvc'de Nasıl Get İşlemi Yaparız ?
 
-Asp.Net Mvc'de  Genel olarak büyük dataları Model'a atarak view içerisinde parametre olarak göndeririz küçük yer kaplamayan datalar da ise  <b>Viewbag</b> kullanılır.
+Asp.Net Mvc'de  Genel olarak büyük dataları Model'a atarak <b>View</b> içerisinde parametre olarak göndeririz küçük yer kaplamayan datalar da ise  <b>Viewbag</b> kullanılır.
 
-İlk olarak istenilen sql sorgusu <b>Linq</b> ile yazılır daha sonrasında <b>action</b> da bir parametre alıyorsak onla filtreleriz ve o gelen veriyi ya model yoluyla view ile yollarız yada <b>viewbag</b> ile gönderip işi çözmüş oluruz.
+İlk olarak istenilen sql sorgusu <b>Linq</b> ile yazılır daha sonrasında <b>Action</b> da bir parametre alıyorsak onla filtreleriz ve o gelen veriyi ya model yoluyla <b>View</b> ile yollarız yada <b>Viewbag</b> ile gönderip işi çözmüş oluruz.
 
 ## Örnekler ile başlayalım öncelikle Northwind Db'yi Kurmamız Gerekiyor
 
@@ -27,14 +27,14 @@ Bunu Database'e Execute Ediyoruz.
 
 ## Default Constructor Kullanımı 
 
-İlk olarak her seferinde <b> entitiy'nin instance'ını </b>almak yerine bir kere default Constructor'da alırsak her <b>action </b>için tekrar tekrar <b>instance </b> almamız gerekmez.
-<b>Default Constructor </b>şöyle çalışır her <b>View'a </b>gidişinize otomatik olarak <b>instance</b> alır <b> ve entity hiçbir zaman null olarak gelmez. </b>
+İlk olarak her seferinde <b> Entitiy'nin instance'ını </b>almak yerine bir kere default Constructor'da alırsak her <b>action </b>için tekrar tekrar <b>instance </b> almamız gerekmez.
+<b>Default Constructor </b>şöyle çalışır her <b>View'a </b>gidişinize otomatik olarak <b>instance</b> alır <b> ve Entity hiçbir zaman null olarak gelmez. </b>
 
 ![](https://i.ibb.co/Wyn25rw/ctor.gif)
 
 ## Actiondaki Verinin Gönderimi
 
-Gördüğünüz gibi var bir değişken açtım ve içerisine  tüm tabloyu liste halinde aldım ve o değişkeni <b> return view'ın </b> içerisinde gönderdim.
+Gördüğünüz gibi var bir değişken açtım ve içerisine  tüm tabloyu liste halinde aldım ve o değişkeni <b> return View'ın </b> içerisinde gönderdim.
 
 ![](https://i.ibb.co/27kWXkM/2.jpg)
 
@@ -48,7 +48,7 @@ Burada sayfanın üst kısmında başında  @  ile  küçük m harfi ile başlay
 
 Burada ben table'a basmak istiyorum ve table işimi net bir şekilde görecektir. bir  html table'ında verileri gösterelim.
 
-<b>Önemli Not: Foreach ile Model'i çağırırken `M`  harfi büyük olarak çağrılır küçük m yazarsanız çalışmaz </b>
+<b>Önemli Not: Foreach ile Model'i çağırırken `M`  harfi büyük olarak çağrılır küçük 'm' yazarsanız çalışmaz </b>
 
  
 ## Anlatım
@@ -66,7 +66,7 @@ GetCategory adında bir <b>Action</b> Oluşturdum  ve parametre olarak <b>Id</b>
 
 
 ![](https://i.ibb.co/G0qwMzY/4.jpg)
-Burada gördüğünüz gibi modele direk Category tablosunu yazdım tek veri geldiği için burada <b> list şeklinde kullanılmaz</b> 
+Burada gördüğünüz gibi modele direk Category tablosunu yazdım tek veri geldiği için burada <b> List şeklinde kullanılmaz</b> 
 
 daha sonrasında` @Model.CategoryName` şeklinde veriyi çektim burada <b> foreach ile dönmüyoruz sebebi tek veri geldiği için döneceğimiz bir data yok </b>
 
