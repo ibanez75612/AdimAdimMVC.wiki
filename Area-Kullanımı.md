@@ -54,7 +54,7 @@ Artık proje çalışıyor...
 
  **Areadaki Home Controller'ın Index View'ına** gidip burası **Area** Yazdım. Şimdi normal **Home Controller'ım** da ki **Index View'ına** gidip **Area'ya** yönlendiren butonu yapacağım.
 
- Html.ActionLink ile eklemiş olduk Area olarak bir Attirbute oluşturduk ve içerisine "Admin" yazmış olduk bu şekilde area'ya gideceğini belirtmiş olduk
+ **Html.ActionLink** ile eklemiş olduk Area olarak bir Attirbute oluşturduk ve içerisine "Admin" yazmış olduk bu şekilde area'ya gideceğini belirtmiş olduk
 
 ![](https://i.ibb.co/gFszzKM/area.gif)
 
