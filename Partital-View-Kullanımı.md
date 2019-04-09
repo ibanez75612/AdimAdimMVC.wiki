@@ -1,11 +1,10 @@
-## Partital View Nedir ?
+## Partital View Nedir?
 
-Layouta bağlı olmayan sadece düz html olan bir **View** düşünün ve o **View'ı** da istediğiniz  yerde çağırıp kullanabiliyorsunuz.
+Layouta bağlı olmayan sadece düz html olan bir **View** düşünün ve o **View'ı** da istediğiniz yerde çağırıp kullanabiliyorsunuz.
 
-## Partital View Mantıksal Olarak Nasıl Çalışır ?
+## Partital View Mantıksal Olarak Nasıl Çalışır?
 
 Controller Action biçimi  Normal **View** ile aynıdır tek farkı *View** oluştururken bu ** Partital Viewdır** olan seçeneği seçmeniz ve **return View()** değilde **return PartitialView()** şeklide döndürmeniz gerekmektedir. **Partital View'de** Title Layout gibi şeyler bulunmaz zaten bulunursa bir anlamı kalmış olmuyor.
-
 
 ## Partital View Kullanımı 
 
@@ -27,7 +26,7 @@ PartitalCategory adında bir **Action**  oluşturdum ve **Action**'u **PartitalV
 
 Şimdi **Partital View** döndüren **Actionumuza View** ekleyelim.
 
-Burada `Create as Partital View` Seçeneğini seçip tamamlıyoruz yani bu **Partital Viewdir** diyoruz. Gördüğünüz gibi html sayfası bomboş ne layout ne **Viewbag.Title** hiç bir şey yok.
+Burada `Create as Partital View` Seçeneğini seçip tamamlıyoruz yani bu **Partital Viewdir** diyoruz. Gördüğünüz gibi html sayfası bomboş ne layout ne **Viewbag.Title** hiçbir şey yok.
 
 ![](https://i.ibb.co/M8sQPQk/partital.gif)
 
@@ -37,7 +36,7 @@ Gördüğünüz gibi **Html Action** link koydum ama basınca **Home Index'e** g
 
 ![](https://i.ibb.co/Ryrs3xg/4.jpg)
 
-## Html Action Nedir ?
+## Html Action Nedir?
 
 **Html Action**  yazdığınız **Partital Viewleri** çağırmak için kullanılır. İçerisinde **Parametre olarak Action Adı Ve Controller Adı** alır.
 
