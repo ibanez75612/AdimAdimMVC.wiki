@@ -1,7 +1,7 @@
-## Custom Model Nedir ?
+## Custom Model Nedir?
 **Custom Model** **Generic Collection** gibi çalışan aynı zamanda içerisinde istediğimiz farklı türden değişkenleri içerisine koyabildiğimiz bir yapıdır.
 
-## Custom Model Nerelerde Kullanılır ?
+## Custom Model Nerelerde Kullanılır?
 
 **Custom Model** genel olarak modeldan **View'a** birden fazla tablo olan içeriği **Controller** da çekip **View'a** tek bir şekilde **Model** yoluyla kullanmak için kullanılır. **Viewbag** büyük verilerde yüksek performanslı çalışmayacağı için **Custom Model** yöntemine yöneliriz.
 
@@ -13,7 +13,7 @@ Daha önceki konularda **EntityFramework Modeli** oluştururken tabloya göre ti
 
 ## Örnek) AppUser Adında Bir Model Oluşturun Ve İçerisine Gerekli Propertyleri Ekleyin
 
-## Nasıl Custom Model Oluşturulur ?
+## Nasıl Custom Model Oluşturulur?
 
 **Projemizde Models klasöründe sağ tıklayıp =>Add =>Class..'a tıklıyoruz.**
 
@@ -63,7 +63,7 @@ GetManyTableModel adında bir class Oluşturuyoruz içerisinde **Property** olar
 
 Daha sonra GetAll adında bir action oluşturdum ve **database'imi Default Constructor ile instance'ını almış oldum**
 
-daha sonra oluşturduğum **GetManyTableModel'in** **instance'ını** aldım ve database'den gelen sorguları içerisine atıp **Model** olarak **View'a** gönderdim.
+Daha sonra oluşturduğum **GetManyTableModel'in** **instance'ını** aldım ve database'den gelen sorguları içerisine atıp **Model** olarak **View'a** gönderdim.
 
 ![](https://i.ibb.co/LtHt69M/6.jpg)
 
