@@ -1,8 +1,8 @@
-## Html Helper Nedir ?
+## Html Helper Nedir?
 
 Html helper Backend Developerların işlerini kolaylaştırmak için html'e fazla el sürülmemesi için tasarlanmıştır C# kodu yazar gibi **@** ile **@html.** şeklinde razor syntaxında çağırmış oluyoruz ve böylece fazlasıyla html yazmaktan kurtuluyoruz.
 
-## Html Helper Nerelerde Kullanılır ?
+## Html Helper Nerelerde Kullanılır?
 
 Bu konuyu yazmadan önceki konularda formu post ettirirken kullanmıştım hatırladığınız kadarıyla çok fazla view örneği vermedim ama bu konu herhalde orası için iş görecektir.
 
@@ -56,7 +56,7 @@ Daha sonrasında ise razor syntaxlı olanı yazdım orada ilk kısma <a>Linke Gi
 
 ## Action Tarafı
 
-Burada  birden fazla kullanmak istersen ne yapacağımızı göreceğiz örnek olarak bir tane SelectListİtem göstereceğim oda dropdown gibi düşünün text ve value değeri tutuyor bizde bunu **List** şeklide oluşturduk daha sonra for ile 500 kere döndüm daha sonrasında ise model'e göndermiş oldum.
+Burada birden fazla kullanmak istersen ne yapacağımızı göreceğiz örnek olarak bir tane SelectListİtem göstereceğim o da dropdown gibi düşünün text ve value değeri tutuyor bizde bunu **List** şeklide oluşturduk daha sonra for ile 500 kere döndüm daha sonrasında ise model'e göndermiş oldum.
 
 Bir **Action** daha oluşturdum **List** item'da olan value kolonları onun id parametresine Html.ActionLink ile yönlenecek.
 
