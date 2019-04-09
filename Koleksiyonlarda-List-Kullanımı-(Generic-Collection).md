@@ -2,16 +2,16 @@
 <Center> Asp.Net Mvc'de Genel Olarak Koleksiyonlar Çok Fazla  Kullanılmaktadır Adım Adım Mvc Konusunda Başlamadan Önce Biraz Koleksiyonlar İle Isınıp Yolumuza Başlıyor Olacağız</Center>
 
 
-### Kısaca Koleksiyonlardan Bahsedeyim
+### Koleksiyonlar
  C# da koleksiyonlar çıktığından beri Dizi vs kullanım sayısı çok azaldı ve koleksiyonlar gerçekten çok pratik ve kolay bir şekilde iş çözüyor o yüzden ilk konumuz koleksiyonlardan başlıyorum. Buradaki amaç birazcık Entityframework’e biraz da Mvcdeki temp nesne tutarken ki kolaylığın uyumunu sağlamak için koleksiyonlardan başlıyoruz.
 
-### Konuda Gösterim Aracı Olarak Console Application   Tercih Edilmiştir
+### Konuda Gösterim Aracı Olarak Console Application Tercih Edilmiştir
 
 ### Yeterlilik
-Bu Konu için Temel C# ve Dizilerden  haberdar olmanız gerekmektedir.
+Bu Konu için Temel C# ve Dizilerden haberdar olmanız gerekmektedir.
 
 ### Not
-Başlamadan kısa bir not bu konuda çok fazla detaya inilmemiştir  ısınmak amacı ile liste tiplerinde işlemler yapılmıştır koleksiyonlar bunlarla kısıtlı değildir
+Bu konuda çok fazla detaya inilmemiştir. Isınmak amacı ile liste tiplerinde işlemler yapılmıştır Koleksiyonlar bunlarla kısıtlı değildir
 
 ### Koleksiyon Ve Dizi Farkları
 Koleksiyonlar dizilere göre bize daha fazla özgürlük verir. Çünkü koleksiyonlar içinde her türden nesne tutabiliriz. Ayrıca koleksiyonların boyutu sabit değildir. Eleman eklendikçe boyut dinamik olarak artar. Koleksiyonlar bize bunun gibi benzer avantajlar da verir. Konuyu işledikçe bu avantajları göreceksiniz.
@@ -23,7 +23,7 @@ Koleksiyonlar dizilere göre bize daha fazla özgürlük verir. Çünkü koleksi
 Listeler görüldüğü gibi belirlediğiniz değişkene göre o tip’de (Object) değerler alır 
 
 
-### String Bir Listeye Nasıl Eleman Ekleriz ?
+### String Bir Listeye Nasıl Eleman Ekleriz?
 "Add()" Metodu Kullanarak içerisine alacağı türden objeyi veririz 
 
 ![Eleman Eklemek](https://i.ibb.co/7t3zYm0/2.jpg)
@@ -95,7 +95,7 @@ Skip Atlama işine yarar Skip(20) Yazarsak ilk 20 Elemanı Atlar
 Take kaç tane eleman alacağı söylenirse o kadar elemanı getirir. Take(30) dersek 30 eleman gelir.
 ## Kod
 ![take ve skip örneği](https://i.ibb.co/pdNwNRZ/9.jpg)
-<b> not '#endregion' kısmına takılmayınız o kodları gizlerken kullandığım şey onu görmezden gelin kendi denemelerinizde yazmayınız </b>
+<b> not '#endregion' kısmına takılmayınız -kodları gizlerken kullanılmıştır- onu görmezden gelin kendi denemelerinizde yazmayınız </b>
 
 ## Ekran Çıktısı
 
