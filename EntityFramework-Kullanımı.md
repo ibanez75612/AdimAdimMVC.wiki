@@ -123,7 +123,7 @@ Burada `SingleOrDefault(); ` 'u öğreneceğiz  `SingleOrDefault(); ` <b> veriyi
 
 Burada <b>Lambda</b> da kullanmış olduk ancak bunu koleksiyon konusunda anlatmıştım.
 
-kodda gördüğünüz gibi sql sorgusu gibi 1 idli üyeyi çağırdım ve oda tek sonuç döndürüyor bu yüzden `Foreach`ile dönememe gerek yok
+kodda gördüğünüz gibi sql sorgusu gibi 1 idli üyeyi çağırdım ve o da tek sonuç döndürüyor bu yüzden `Foreach`ile dönememe gerek yok
 
 ## Örnek EntityFramework İle Veri Güncellemek
 
