@@ -1,4 +1,4 @@
-## Session Nedir ?
+## Session Nedir?
 
 <b>Session</b> genel olarak küçük çaplı verileri tutmak için kullanılır.
 
@@ -6,7 +6,7 @@
 
 
 
-## Session Nerelerde Kullanılır ?
+## Session Nerelerde Kullanılır?
 
  
 Örnek verirsek bir siteye login (beni kaydet'i seçmediğinizi varsayıyorum) oldunuz ve orada vakit geçirdiniz sonra yemek yapmaya gittiniz veya işiniz çıktı tekrar geldiğinizde siteden logininiz düştüğünü göreceksiniz. sebebi default olarak bir sunucunun <b>Session</b> tutma süresi 40 dakikadır bazı siteler bunu 20 dakika gibi rakamlara düşürür çok fazla user var ise eğer sunucunun kaynakları aşırı kullanıma gireceği için yüklenme yapmaması önlem olarak <b>Session</b> süresini düşürürler.
@@ -19,7 +19,7 @@ Ayrıca Session Viewlarda @ ile çağırılı kullanılabilir.
 
 ## Session'a Nasıl Veri Aktarılır ?
 
-Session Objectir her türlü veriyi içerisine alır 
+Session Objecttir her türlü veriyi içerisine alır 
 
 Session aynı <b>Viewbag</b> gibi dinamiktir.  ancak <b>Viewbag</b> sadece olduğu <b>Action</b>'da çalışır.
 
