@@ -20,7 +20,7 @@ Gif'de gördüğünüz gibi <b>Viewbag</b> <b>Object</b> olduğu için içerisin
 
 ![](https://i.ibb.co/RjqPb4k/viewbag2.gif)
 
-Gif'de gördüğünüz gibi  <b>Scop(@)</b> ile <b>Viewbag.</b> yazıyorum hiç bir şey gelmiyor ancak dinamik olduğu için isimlere <b>Controller</b>'dan kesin olarak bakıyorum yanlış yazarsanız veri gelmez hatada vermez hiç bir şey olmamış gibi tepki verir.
+Gif'de gördüğünüz gibi  <b>Scop(@)</b> ile <b>Viewbag.</b> yazıyorum hiç bir şey gelmiyor ancak dinamik olduğu için isimlere <b>Controller</b>'dan kesin olarak bakıyorum yanlış yazarsanız veri gelmez hata da vermez hiç bir şey olmamış gibi tepki verir.
 
 ## Konu Projesi
 
