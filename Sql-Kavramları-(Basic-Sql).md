@@ -1,11 +1,11 @@
 ### Adım Adım Mvc Serisi Hakkında 
 Bu Bölümümüzde Öncelikle Asp.Net Mvc’ye geçmeden önce T-Sql Ve Database Kavramından Biraz Bahsedeceğim Burada ne çok ileri nede çok basic şeyler göreceğiz internette bir çok eğitim var ben genel olarak bizim işime yarayan şeyleri yazacağım çok detay arıyorsanız veya anlamadıysanız konu başlığı ile google'da ararsanız milyonlarca örnekler var ben sadece fikrinizin olmasını istediğimden seriye bu konuyu da eklemiş oldum.
 
-### Sql Nedir ?
+### Sql Nedir?
 
 SQL, verileri yönetmek ve tasarlamak için kullanılan bir veritabanı yönetim sistemidir. SQL, kendisi bir programlama dili olmamasına rağmen birçok kişi tarafından programlama dili olarak bilinir. SQL herhangi bir veri tabanı ortamında kullanılan bir alt dildir. SQL ile yalnızca veri tabanı üzerinde işlem yapılabilir. 
 
-### Veri Nedir ?
+### Veri Nedir?
 Bilgisayara girilen, bilgisayar tarafından saklanabilen ve işlenebilen her şeye veri denir
 Veri saklamak ve duruma göre o verileri filtreli ve organize etmek için Sql'i kullanırız.
 
@@ -21,7 +21,7 @@ Veri saklamak ve duruma göre o verileri filtreli ve organize etmek için Sql'i 
 
 ***
 
-### Öncelikle Database Nedir Ve Mantığı Nedir ?
+### Öncelikle Database Nedir Ve Mantığı Nedir?
 * Database sizin bilgisayar veya sunucunuz da sınırsız oluşturabileceğiniz bir veri deposu diyebiliriz.
 * Databaseler <b>tablolar</b> ile çalışır ilk oluşturduğunuzda boş bir yapı olur ve hiç tablo oluşmaz daha sonrasında sizin belirlediğiniz düzene göre <b>tablolar</b> oluşturursunuz.
 * Her proje için ayrı ayrı database açmalıyız her şeyi tek bir database de yönetemeyiz.Sebebi tablo isimleri çakışabilir daha eksik gidebilir  tablo isimleri kafanızı karıştırır vs  o yüzden her projenizde  yeni bir database açıp temiz şekilde tablo oluşturunuz.
@@ -31,7 +31,7 @@ Veri saklamak ve duruma göre o verileri filtreli ve organize etmek için Sql'i 
 
 ***
 
-## Database Nasıl Oluşturulur ?
+## Database Nasıl Oluşturulur?
 Sql Temel olarak ingilizce kelimelerden oluşur ingilizceniz temel seviyede ise pek zorlanacağınızı düşünmüyorum.
 
 Sql Management studio'yu açtıktan sonra serverimize bağlıyoruz daha sonra üst menüden <b> New Query'e  </b> tıklıyoruz.
@@ -56,7 +56,7 @@ Eğer Use yapmadan devam ederseniz yaptıgınız hiç bir değişiklik sizin db'
 * Execute Butonu
 * F5 Tuşu
 
-Peki Execute butonu nerde derseniz ?
+Peki Execute butonu nerede derseniz:
 
 ![](https://i.ibb.co/frxr5d3/3.jpg)
 
@@ -68,7 +68,7 @@ Gördüğünüz gibi  <b>"Commands completed successfully."</b> yazısı çıkı
 
 
 
-## Database'i Nerede Görebilirim ?
+## Database'i Nerede Görebilirim?
 Database sol menüde <b>Databases</b> klasörü görünümlü tree'nin içindedir + ye basarak tüm databaseleriniz görebilirsiniz.
 
 
@@ -86,7 +86,7 @@ O yüzden kodun üzerini mouse ile seçip işlemimizi yapıyoruz.
 
 ***
 
-# Tablo  Nasıl Oluştururuz ?
+# Tablo  Nasıl Oluştururuz?
 ## Tablo Syntaxı
 
 `Create Table Tablo İsmi (KolonAdı1 [Değişken] [İlk kolon Benzersiz Olmalı],Kolon2 [Değişken] )`   Şeklinde Oluşturulur.
@@ -107,10 +107,10 @@ bu örnek ile basit sade bir tablo oluşturmuş oldum ve maouse ile sadece derle
 
 Kolon Sayısını Her Seferinde Otomatik Arttırmak İçin  <b>Identity</b> kullanmalıyız.
 
-## Identity Nedir Ne İşe Yarar ? 
+## Identity Nedir Ne İşe Yarar? 
 Burada Şöyle Bir mantık var İlk Kolon Genel Olarak Id ‘ismi alır ve Birincil Kolondur ve Id veri ekledikte her seferinde artar 1 den başlayıp 2 -3-4 şeklinde gidebilir istersek 2 şer 2 şer arttırabilirsiniz bir çok seçenek var burada bunu Identity İle Yaparız
 
-## Primary Key Nedir Ne İşe Yarar ? 
+## Primary Key Nedir Ne İşe Yarar? 
 Benzersiz Yapı Oluşturma <b> Primary Key </b>
 Mesela kayıtlar 1-2-3-4 diye giderken bir anda 4—5—6-4 şeklinde gitmemeli benzersiz olmalı o yüzden primary key ekleyerek o kolon sadeleştiriyoruz. Olan bir id bir daha tekrar edemiyor.
 
@@ -192,7 +192,7 @@ Sql'de Birden fazla koşul var ise and operatörü kullanılır C# da olsa && ku
 
 ![](https://i.ibb.co/pvBqhQN/16.jpg)
 
-### Örnek AppUser Tablosunda Kaç Adet Kayıt Vardır ? Bunu Listeleyiniz
+### Örnek AppUser Tablosunda Kaç Adet Kayıt Vardır? Bunu Listeleyiniz
 
 Burada <b>Count</b>'u kullanacağız <b>Count</b> <b>Sayma</b> İşlemi Yapar.
 
