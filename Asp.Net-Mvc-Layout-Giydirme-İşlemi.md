@@ -5,26 +5,25 @@ Layout projemiz boyunca kullanacağımız ekran tasarımlarının olduğu ana ç
 
 ## Layout Ne İşe Yarar ?
 
-Layout projemizin kullanıcıya görünen kısmıdır teknik olarak bakarsak  **UI UX** kısmıdır. Html olarak oluşan tasarımı  kullanıcı etkileşimi ve güzel bir görünümde olması sağlanır. Kullanıcıya güzel ve şık bir tasarım uyarlayarak sunulur.
+Layout projemizin kullanıcıya görünen kısmıdır. Teknik olarak bakarsak  **UI UX** kısmıdır. Html olarak oluşan tasarımı kullanıcı etkileşiminde ve güzel bir görünümde olması sağlanır. Kullanıcıya güzel ve şık bir tasarım uyarlayarak sunulur.
 
-## Html Düzenlemede Yardımcı Kaynak Ne Kullanabiliriz ?
+## Html Düzenlemede Yardımcı Kaynak Ne Kullanabiliriz?
 
 Ben <a href="https://notepad-plus-plus.org/download/v7.6.4.html">NotePad++'ı</a> çok fazla kullanıyorum tema işlerinde html ile ilgili düzenlemeleri orada yapabilirsiniz. Zaten alt kısımdaki örnekte 1-2 yerde kullandım.
 
-## Template'i Nereden İndirebiliriz ?
+## Template'i Nereden İndirebiliriz?
 
-Html tasarımı satın alabiliriz yada sitelerden çekebiliriz bu işlem çok zor değil ama biraz yasa dışı olabilir ama html olan temalar **Httrack**  yardımı ile çekilebilir. Yada Google'dan free html template şeklinde arayarak tema bulabiliriz.
+Html tasarımı satın alabiliriz ya da sitelerden çekebiliriz. Bu işlem çok zor değil ama biraz yasa dışı olabilir. Html olan temalar **Httrack**  yardımı ile çekilebilir. Ya da Google'dan free html template şeklinde arayarak tema bulabiliriz.
 
 ## Template Linki 
 
-Ben bir tane işimizi görecek bir template buldum
+Ben bir tane işimizi görecek bir template buldum:
 
 [Eterna Template](https://github.com/furk4nyuksel/AdimAdimMVC/blob/master/Eterna.zip)
 
-## Layout Page Nasıl Eklenir ?
+## Layout Page Nasıl Eklenir?
 
-Yeni bir proje oluşturduğunuzda size otomatik View => Shared klasörünün altında bir adet hazır bir page verir (herhangi bir **Actiona View** eklediğiniz de oluşturur) biz kendimize yeni bir layout page açıp onun üzerinden indirdiğimiz template ile birleştirip template'i giydirmiş olacağız.
-
+Yeni bir proje oluşturduğunuzda size otomatik View => Shared klasörünün altında bir adet hazır bir page verir (herhangi bir **Actiona View** eklediğiniz de oluşturur) Biz kendimize yeni bir layout page açıp onun üzerinden indirdiğimiz template ile birleştirip template'i giydirmiş olacağız.
 
 
 İlk Olarak View Klasörüne Sağ Tıklıyoruz => Add=> New Item 'a Tıklıyoruz
@@ -44,11 +43,11 @@ Gördüğünüz gibi bize  basit bir html sayfa verdi **@ViewBag.Title** ve **@R
 
 Şimdi sayfa oluşturduk ancak Html Template deki gereksiz şeyleri silip o halini bizim template'in içerisine atmamız gerekiyor.
 
-404.html bizim işimizi görecektir içerisi yeterince boş şimdi oraya girip fazla olan yazıları silip orta alanı tamamen boşaltacağım
+404.html bizim işimizi görecektir içerisi yeterince boş şimdi oraya girip fazla olan yazıları silip orta alanı tamamen boşaltacağım.
 ![](https://i.ibb.co/YZWXFVY/4.jpg)
 
 
-Sileceğim  ve düzenleyeceğim kısımları buldum
+Sileceğim ve düzenleyeceğim kısımları buldum
 
 ![](https://i.ibb.co/vXCZ0Wh/5.jpg)
 
@@ -56,7 +55,7 @@ Sileceğim  ve düzenleyeceğim kısımları buldum
 
 ![](https://i.ibb.co/JyRT9zf/6.jpg)
 
-Bulduğumuz tema da footer sabit olmadığından boşluk olmadığı için yukarı çıkmış bu çok büyük bir sıkıntı değil sayfalarımızda tasarım olacağı için o satır ekleme yaptıkça aşağı inecek ve düzgün gözükecektir.
+Bulduğumuz tema da footer sabit olmadığından boşluk olmadığı için yukarı çıkmış. Bu çok büyük bir sıkıntı değil sayfalarımızda tasarım olacağı için o satır ekleme yaptıkça aşağı inecek ve düzgün gözükecektir.
 
 ![](https://i.ibb.co/Gsj3CZD/7.jpg)
 
@@ -77,7 +76,7 @@ _template'in üzerine 404.html deki tüm  html kodları yapıştırıyoruz ve ş
 
 ![](https://i.ibb.co/YXQz1wN/10.jpg)
 
-Şimdi ise RenderBody'i yorum satırı olarak belirttiğimiz  yere ekleyeceğiz.
+Şimdi ise RenderBody'i yorum satırı olarak belirttiğimiz yere ekleyeceğiz.
 
 ![](https://i.ibb.co/2Wp8B56/11.jpg)
 
