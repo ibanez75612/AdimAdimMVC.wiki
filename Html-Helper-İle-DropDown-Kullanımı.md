@@ -1,6 +1,6 @@
 ## Html Helper İle DropDown Kullanım
 
-Bu konuyu ayrı yazıyorum sebebi biraz karışık bir konu olması html helper konusuna yazsaydım belki çok fazla dikkat edilemeyecekti o yüzden bu konuyu ayrı yazmaya karar verdim.
+Bu konuyu ayrı yazıyorum sebebi biraz karışık bir konu olması ve html helper konusuna yazsaydım belki çok fazla dikkat edilemeyecekti o yüzden bu konuyu ayrı yazmaya karar verdim.
 
 ## Yapılış Şekilleri Hakkında
 
@@ -21,7 +21,7 @@ Bu örneği yaparken Northwind database'i kullanacağız.
   `<option value="4">Audi</option>`
 `</select>`
 
-Yukarıdali kodda gördüğünüz gibi **Value** alanı var bu alan genelde database den gelen tablonun Id kısmıdır birde markaların olduğu yerde **Text** alanı vardır buda tablodaki gelen verilerin name alanı olarak geçer.
+Yukarıdaki kodda gördüğünüz gibi **Value** alanı var bu alan genelde database den gelen tablonun Id kısmıdır birde markaların olduğu yerde **Text** alanı vardır buda tablodaki gelen verilerin name alanı olarak geçer.
 Genel olarak özetler isek **Text** ve **Value** alanlarını doldurmamız gerekiyor
 
 ## Örnek 1 Categories tablosundaki verileri dropdown'da gösteriniz.
@@ -67,7 +67,7 @@ Burada da **ViewBag'e** as diyerek yani **ViewBag** aslında **SelectList'tir** 
 
 ## Görünümü
 
-İki görünümde aynı gördüğünüz gibi hiç bir fark yok seçim sizin 1. örnekteki gibi veya 2. örnekteki gibi tercihe göre **Dropdown** oluşturabilirsiniz.
+İki görünümde aynı gördüğünüz gibi hiçbir fark yok seçim sizin 1. örnekteki gibi veya 2. örnekteki gibi tercihe göre **Dropdown** oluşturabilirsiniz.
 
 ![](https://i.ibb.co/WDBHzcP/7.jpg)
 
