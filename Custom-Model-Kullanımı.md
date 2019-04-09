@@ -57,7 +57,7 @@ List oluşturup tipini **AppUserModel** den aldım. Ve **AppUserModel** tipinde 
 
 GetManyTableModel adında bir class Oluşturuyoruz içerisinde **Property** olarak çekmek istediğim tabloların ismini list olarak yazdım.
 
-![](https://ibb.co/HKWp4qh)
+![](https://i.ibb.co/j8cZfDJ/5.jpg)
 
 ## Action
 
