@@ -1,15 +1,14 @@
-## Get İşlemleri Nedir ?
+## Get İşlemleri Nedir?
 
-Get işlemi herhangi bir Database veya veri kaynağından alınan verilerin okuma ve  gösterme işlemi şeklinde isimlendirilir.
+Get işlemi herhangi bir Database veya veri kaynağından alınan verilerin okuma ve gösterme işlemi şeklinde tanımlanabilir.
 
-## Asp.Net Mvc'de Nasıl Get İşlemi Yaparız ?
+## Asp.Net Mvc'de Nasıl Get İşlemi Yaparız?
 
-Asp.Net Mvc'de  Genel olarak büyük dataları Model'a atarak <b>View</b> içerisinde parametre olarak göndeririz küçük yer kaplamayan datalar da ise  <b>Viewbag</b> kullanılır.
+Asp.Net Mvc'de genel olarak büyük dataları Model'a atarak <b>View</b> içerisinde parametre olarak göndeririz. Küçük yer kaplamayan datalarda ise <b>Viewbag</b> kullanılır.
 
-İlk olarak istenilen sql sorgusu <b>Linq</b> ile yazılır daha sonrasında <b>Action</b> da bir parametre alıyorsak onla filtreleriz ve o gelen veriyi ya model yoluyla <b>View</b> ile yollarız yada <b>Viewbag</b> ile gönderip işi çözmüş oluruz.
+İlk olarak istenilen sql sorgusu <b>Linq</b> ile yazılır daha sonrasında <b>Action</b> da bir parametre alıyorsak onla filtreleriz ve o gelen veriyi ya model yoluyla <b>View</b> ile yollarız ya da <b>Viewbag</b> ile gönderip işi çözmüş oluruz.
 
 ## Örnekler ile başlayalım öncelikle Northwind Db'yi Kurmamız Gerekiyor
-
 
 [NortWindScript'i İndir](https://raw.githubusercontent.com/furk4nyuksel/AdimAdimMVC/master/Northwind.sql)
 
@@ -23,7 +22,7 @@ Bunu Database'e Execute Ediyoruz.
 ![](https://i.ibb.co/GQNJ0bv/northwind.jpg)
 
 
-## Örnek 1) Olarak Kategori Tablosunun Tümünü Getirin Ve Listeleyin
+## Örnek 1) Kategori Tablosunun Tümünü Getirin Ve Listeleyin
 
 ## Default Constructor Kullanımı 
 
@@ -34,7 +33,7 @@ Bunu Database'e Execute Ediyoruz.
 
 ## Actiondaki Verinin Gönderimi
 
-Gördüğünüz gibi var bir değişken açtım ve içerisine  tüm tabloyu liste halinde aldım ve o değişkeni <b> return View'ın </b> içerisinde gönderdim.
+Gördüğünüz gibi var bir değişken açtım ve içerisine tüm tabloyu liste halinde aldım ve o değişkeni <b> return View'ın </b> içerisinde gönderdim.
 
 ![](https://i.ibb.co/27kWXkM/2.jpg)
 
@@ -46,14 +45,14 @@ Burada sayfanın üst kısmında başında  @  ile  küçük m harfi ile başlay
 
 ## Verilerin Html'e Basılması
 
-Burada ben table'a basmak istiyorum ve table işimi net bir şekilde görecektir. bir  html table'ında verileri gösterelim.
+Burada ben table'a basmak istiyorum ve table işimi net bir şekilde görecektir. Bir  html table'ında verileri gösterelim.
 
 <b>Önemli Not: Foreach ile Model'i çağırırken `M`  harfi büyük olarak çağrılır küçük 'm' yazarsanız çalışmaz </b>
 
  
 ## Anlatım
 
-ilk olarak foreach ile Model'i döndürdüm Modeli çekerken `Model` yazarak çektim daha sonra bir html ile tablo oluşturdum her data geldiğinde foreach ile yeni bir tablo açarak onları listelemiş oldum.
+İlk olarak foreach ile Model'i döndürdüm Modeli çekerken `Model` yazarak çektim. Daha sonra bir html ile tablo oluşturdum her data geldiğinde foreach ile yeni bir tablo açarak onları listelemiş oldum.
 
 ![](https://i.ibb.co/N77WkKS/table.gif)
 
@@ -62,13 +61,13 @@ ilk olarak foreach ile Model'i döndürdüm Modeli çekerken `Model` yazarak çe
 
 ![](https://i.ibb.co/VtntnYR/3.jpg)
 
-GetCategory adında bir <b>Action</b> Oluşturdum  ve parametre olarak <b>Id</b> aldırdım daha sonra o parametreden gelen değere göre sorgu atıyorum ve parametrede hata olmasın diye ilk değerini 0 verdim  <b>return View'in</b> içerisinde göndermiş oldum ön yüzde işim bitmiş oldu şimdi <b>View </b> oluşturalım.
+GetCategory adında bir <b>Action</b> oluşturdum  ve parametre olarak <b>Id</b> aldırdım daha sonra o parametreden gelen değere göre sorgu atıyorum ve parametrede hata olmasın diye ilk değerini 0 verdim  <b>return View'in</b> içerisinde göndermiş oldum ön yüzde işim bitmiş oldu şimdi <b>View </b> oluşturalım.
 
 
 ![](https://i.ibb.co/G0qwMzY/4.jpg)
 Burada gördüğünüz gibi modele direk Category tablosunu yazdım tek veri geldiği için burada <b> List şeklinde kullanılmaz</b> 
 
-daha sonrasında` @Model.CategoryName` şeklinde veriyi çektim burada <b> foreach ile dönmüyoruz sebebi tek veri geldiği için döneceğimiz bir data yok </b>
+Daha sonrasında` @Model.CategoryName` şeklinde veriyi çektim burada <b> foreach ile dönmüyoruz sebebi tek veri geldiği için döneceğimiz bir data yok </b>
 
 
 ## Kısa Özet
