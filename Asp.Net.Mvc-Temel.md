@@ -6,7 +6,7 @@ Web sitelerine ilk olarak girdiğinizde beyaz bir sayfa beklersiniz ve o beyaz s
 ![](https://i.ibb.co/KLkdLFQ/lifecycle.gif)
 
 
-## PostBack Nedir ?
+## PostBack Nedir?
 İstemci bir talepte bulunduğunda sayfa sunucuya postalanır ve belirtilen işlemler sunucuda yapıldıktan sonra sayfa tekrar kendisine yönlendirilirse bu işleme <b>PostBack</b> adı verilir.
 
 
@@ -27,7 +27,7 @@ Community Ücretsiz olduğundan bunu kullanmanızı tavsiye ederim <b>Profession
 ## Asp.Net  Bir Programlama Dili midir Hangi Diller İle Çalışır?
 Asp.net bir teknolojidir, bir programlama dili değildir ve <b>C#</b> veya <b>Vb.Net</b> ile (<b>Backend</b>'i) yazılır. <b>Html Css Js</b> ile (<b>Tasarım</b>kısmı )desteklenir.
  
-## Asp.Net.Mvc Nedir ?
+## Asp.Net.Mvc Nedir?
 MVC, uygulama geliştirmede (özellikle web uygulaması geliştirmede) önemli yere sahip mimari desenlerden biridir. Günümüzde MVC denince akla Microsoft’un geliştirdiği ASP.NET MVC Framework gelmektedir, oysa 1979 yılından beri (Microsoft 1975 yılında kurulmuştur) yazılım dünyasında yer almaktadır.
 
 ## Asp.Net'i Ne Ayaklandırır
