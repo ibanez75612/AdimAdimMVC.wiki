@@ -1,7 +1,7 @@
-## EntityFramework Nedir ? 
+## EntityFramework Nedir? 
 <b>EntityFramework</b> Microsoft tarafından geliştirilen .Net tabanlı bir <b>ORM</b> “Object Relational Mapping” aracıdır. Veritabanı ile köprü bir araçtır örneğin database'inizi oluşturdunuz ve o database'de bir çok tablo ve kolonları bulunmakta <b>EntityFramework</b> bu konuda Veritabanındaki tabloları class’lara, kolonları property’lere, kayıtları ise objelere dönüştürerek uygulamanın direkt olarak veritabanına erişmesine gerek kalmadan tüm veritabanı işlemlerini gerçekleştirir. Böylelikle hiç <b>sql</b> <b>query</b>si yazmayız ve bizim yazdıgımız <b>Linq</b> sorgularını alıp <b>Sql</b> <b>Query</b>'sine çevirir.
 
-## Linq Nedir ?
+## Linq Nedir?
 
 <b>LINQ</b> kodlarımız içerisinde, farklı dil kullanmadan, çeşitli ortamlardaki verileri sorgulayıp, filtrelemek için kullanılır. Örneğin <b>Linq</b>'yu<b> Generic Collectionlar</b>da da kullanabilirsiniz.<b> Where Select Count Sum GroupBy</b> gibi birebir <b>Sql</b> ile aynı şeyleri sorgular.
 
@@ -9,10 +9,10 @@
 
 Bu konuya gelmeden Önce <b>Sql ve  Koleksiyon </b> konuları bitirilmeli yoksa buradan hiç bir şey anlamazsınız.
 
-## EntityFramework Model Nedir ?
+## EntityFramework Model Nedir?
 <b>EntityFrameWork</b>  kullanırken oluşturduğumuz database'in tabloları bulunur ve bu tabloları  <b>EntityFrameWork</b>  tabloların isimlerini <b>Classlara</b> çevirip her tablo kolonunu alıp <b>Property</b>'i oluşturur ve bu oluşuma <b>Model<b> denir.
 
-## Model Nasıl Oluşturulur ?
+## Model Nasıl Oluşturulur?
 Model oluşturmadan önce bir database'iniz  olamalı ve o database'deki ilk kolonda <b>Primary key</b>  olmak zorunda olmazsa <b>EntityFramework</b> tabloyu algılamaz.
 
 Şimdi örneklerle gideceğiz ama önce bir database ve tablo oluşturalım 
@@ -74,7 +74,7 @@ gördüğünüz gibi tablomu gösteren bir ekran geldi ve sağ tarafta bir model
 
 Ve  böylece <b>Modeli</b> oluşturmuş olduk.
 
-## EntityFramework Nasıl Kullanılır ?
+## EntityFramework Nasıl Kullanılır?
 
 Ben size şimdilik hızlı kavramanız için <b>Console</b>'da göstereceğim. 
 
@@ -82,7 +82,7 @@ Ben size şimdilik hızlı kavramanız için <b>Console</b>'da göstereceğim.
 
 Öncelikle nerede yazarsak yazalım <b>EntityFramework</b>'ün instance'ını almalıyız. Bunun ismi genel olarak <b>DatabaseAdı+Entities</b> gibi bir şey oluyor. yukarıdaki gift gibi modeli oluşturduktan sonra entites yazarak instance alıyoruz.
 
-## Örnek  Model İle Nasıl Veri Eklerim ?
+## Örnek  Model İle Nasıl Veri Eklerim?
 
 ![](https://i.ibb.co/w0XhtzG/Entity-Add.gif)
 
@@ -106,7 +106,7 @@ Daha sonrasında `TeacherName` kolonunu <b>Guid</b> (30 karakterli bir karışı
 
 `db.SaveChanges() `'i for bittikten sonra yazma sebebimiz her dönüşünde veritabanına eklemesin komple işlem bittikten sonra eklemek istememiz.
 
-## Örnek  EntityFramework İle Veriyi Nasıl Listeleriz ?
+## Örnek  EntityFramework İle Veriyi Nasıl Listeleriz?
 
 Buraya kadar gelip koleksiyon konusunu göz geçirmediyseniz buradan önce bir bakmanızı öneririm şimdi<b>List</b> olarak databaseden gelen ögretmenleri  listeleyip console ekranında göstereceğiz.
 
@@ -115,7 +115,7 @@ Buraya kadar gelip koleksiyon konusunu göz geçirmediyseniz buradan önce bir b
  
 Gif de gördüğünüz gibi `var ` tipinde bir değişken oluşturdum daha sonrasında o var'a `Linq `sorgusu yazdım. `db.TabloAdı().ToList()` şeklinde yazdım daha sonra `Foreach` ile dönüp `Console.WriteLine()` ile verileri ekrana yazmış oldum.
 
-## Örnek EntityFramework  İle  Tekli Veriyi Nasıl Getiririz ?
+## Örnek EntityFramework İle Tekli Veriyi Nasıl Getiririz?
 
 Burada `SingleOrDefault(); ` 'u öğreneceğiz  `SingleOrDefault(); ` <b> veriyi tek bir şekilde getirmeye yarar tek sonuç getirir ya null yada veriyi döndürür </b>. 
 
