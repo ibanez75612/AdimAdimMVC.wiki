@@ -1,42 +1,42 @@
 ## Web Mantığı Nedir Nasıl Çalışır  Yaşam Döngüsü (Life Cycle)
-Web sitelerine ilk olarak girdiğinizde beyaz bir sayfa beklersiniz ve o beyaz sayfadan sonra yavaş yavaş tasarımlar gelemeye başlar bu ne peki bu ne oluyor ?
+Web sitelerine ilk olarak girdiğinizde beyaz bir sayfa beklersiniz ve o beyaz sayfadan sonra yavaş yavaş tasarımlar gelemeye başlar, peki bu nasıl oluyor?
 
-İlk Olarak Siteye Bir <b>Request</b> (İstek) Atıyorsunuz Sonrasında Sunucu (IIS) Size <b>Responce</b> (Yanıt) Veriyor Tasarımlar Gelmeye Başlıyor Ve Site Kullanılabilir Bir Hale Geliyor
+İlk olarak siteye bir <b>Request</b> (İstek) atıyorsunuz sonrasında sunucu (IIS) size <b>Responce</b> (yanıt) veriyor. Tasarımlar gelmeye başlıyor ve site kullanılabilir hale geliyor.
 
 ![](https://i.ibb.co/KLkdLFQ/lifecycle.gif)
 
 
 ## PostBack Nedir ?
-İstemci bir talepte bulunduğunda sayfa sunucuya postalanır ve belirtilen işlemler sunucuda yapıldıktan sonra sayfa tekrar kendisine yönlendirilirse bu işleme <b>PostBack</b>  adı verilir.
+İstemci bir talepte bulunduğunda sayfa sunucuya postalanır ve belirtilen işlemler sunucuda yapıldıktan sonra sayfa tekrar kendisine yönlendirilirse bu işleme <b>PostBack</b> adı verilir.
 
 
 
-## Asp.Net Nedir ?
-Öncelikle ASP ’nin açılımı Active Server Page olarak isimlendirilir. Açılımından da anlaşılacağı üzere, server taraflı bir web geliştirme teknolojisidir. Microsoft tarafından geliştirilmektedir. ASP.Net ile sadece Html tabanlı statik sayfalar değil, dinamik web sayfaları da oluşturabiliriz. 
+## Asp.Net Nedir?
+Öncelikle ASP ’nin açılımı Active Server Page'dir. Açılımından da anlaşılacağı üzere, server taraflı bir web geliştirme teknolojisidir. Microsoft tarafından geliştirilmektedir. ASP.Net ile sadece Html tabanlı statik sayfalar değil, dinamik web sayfaları da oluşturabiliriz. 
 
-## Asp.Net Hangi Platformlarda Çalışır ?
+## Asp.Net Hangi Platformlarda Çalışır?
 Asp.Net Web Platformunda Çalışmaktadır. Aynı zamanda WebApi gibi yöntemi ile mobil cihazlara api yazılıp o platformda da json dosyaları **Parse** edilerek kullanılabilir. 
 
-## Asp.Net Hangi Geliştirme Platformunda Geliştirilir.
+## Asp.Net Hangi Geliştirme Platformunda Geliştirilir?
 <b>Visual Studio </b> 2010 ve üstü - Son Sürüm Olan 2017 Tavsiye Edilir.
 
 Sürüm Olarak <b>Visual Studio </b>'nun Sürümü Bulunmaktadır <b>Community,Professional</b> ve <b>Enterprise</b>
 
 Community Ücretsiz olduğundan bunu kullanmanızı tavsiye ederim <b>Professional</b> ile çoğu işi yapmaktadır. Bir tek <b>CodeLens</b> özelliğini desteklememektedir.
 
-## Asp.Net  Bir Programlama Dilimidir Hangi Diller İle Çalışır ?
-Asp.net bir teknolojidir bir programlama dili değildir ve <b>C#</b> veya <b>Vb.Net</b> ile (<b>Backend</b>'i) yazılır. <b>Html Css Js</b> ile (<b>Tasarım</b>kısmı )desteklenir.
+## Asp.Net  Bir Programlama Dili midir Hangi Diller İle Çalışır?
+Asp.net bir teknolojidir, bir programlama dili değildir ve <b>C#</b> veya <b>Vb.Net</b> ile (<b>Backend</b>'i) yazılır. <b>Html Css Js</b> ile (<b>Tasarım</b>kısmı )desteklenir.
  
 ## Asp.Net.Mvc Nedir ?
 MVC, uygulama geliştirmede (özellikle web uygulaması geliştirmede) önemli yere sahip mimari desenlerden biridir. Günümüzde MVC denince akla Microsoft’un geliştirdiği ASP.NET MVC Framework gelmektedir, oysa 1979 yılından beri (Microsoft 1975 yılında kurulmuştur) yazılım dünyasında yer almaktadır.
 
 ## Asp.Net'i Ne Ayaklandırır
-Asp.Net 'i  IIS (Internet Information Services) ile ayaklandırıp debug ederiz ve IIS destekli hostinglerde canlıya alırız.
+Asp.Net'i  IIS (Internet Information Services) ile ayaklandırıp debug ederiz ve IIS destekli hostinglerde canlıya alırız.
 
 
-## Nedir Bu Mvc ?
+## Nedir Bu Mvc?
 
-<b>Model:</b> Veritabanına erişim, sınıflar(class),veritabanı ilişkileri gibi data ile ilgili işlemlerin yanısıra,<b> EntityFramework</b>, Linq tol Sql, NHibernate, Ado.Net gibi frameworkleri içerisinde bulunduran katmandır.  Kısacası data(veri) işlemleri bu katmanda gerçekleşir.
+<b>Model:</b> Veritabanına erişim, sınıflar (class),veritabanı ilişkileri gibi data ile ilgili işlemlerin yanı sıra,<b> EntityFramework</b>, Linq tol Sql, NHibernate, Ado.Net gibi frameworkleri içerisinde bulunduran katmandır. Kısacası data(veri) işlemleri bu katmanda gerçekleşir.
 
 <b>View:</b> istemcinin gördüğü arayüzü içeren katmandır, genellikle Model katmanındaki verinin kullanılması ile oluşturulur. View katmanının Model ve Controller katmanlarından ayrılması ile arayüz değişikliklerinin uygulamanın diğer katmanlarını değiştirmeye gerek kalmadan yapılabilmesi sağlanmıştır. <b>Html Js Ve Css</b> ile güzel görüntüler ortaya çıkarılır
 
@@ -50,19 +50,19 @@ MVC uzun yıllardır bir çok framework’te ve programlama dilinde kullanılmı
 
  
 
-## Asp.Net.Mvc Projesi Nasıl Oluşturulur ?
+## Asp.Net.Mvc Projesi Nasıl Oluşturulur?
 
 ![](https://i.ibb.co/3YrYyDx/1.jpg)
 
 File => New Project'e bastıktan sonra  <b>Visual C# </b> Kısmından   <b>Asp.Net Web Application (.NetFramework) </b> 'ı seçiyoruz
 Name kısmına ise belirlediğmiz proje adını Giriyoruz 
 
-Solition kısmına genel bir isimlendirme veriyoruz. Ve daha sonra  <b>OK</b>'a basıyoruz.
+Solution kısmına genel bir isimlendirme veriyoruz. Ve daha sonra  <b>OK</b>'a basıyoruz.
 
 
 ![](https://i.ibb.co/28NgB2R/2.jpg)
 
-Önümüze böyle bir pencere geliyor. Buradan  üstteki kutucuklardan <b>Empty</b> seçeneğini seçip
+Önümüze böyle bir pencere geliyor. Buradan üstteki kutucuklardan <b>Empty</b> seçeneğini seçip
 <b>Add folders And core references for: </b> kısmından ise <b>MVC</b> tikini işaretliyoruz.
 
 ![](https://i.ibb.co/fDqxb3B/3.jpg)
@@ -71,7 +71,7 @@ Gördüğünüz gibi projemizi oluşturmuş olduk.
 
 ![](https://i.ibb.co/S5KZb4w/4.jpg)
 
-Gördüğünüz Gibi <b>Model View Controller</b>  klasörü açıldı.
+Gördüğünüz Gibi <b>Model View Controller</b> klasörü açıldı.
 
 Yukarıda yazdığım gibi ilk başta <b>Page</b>  oluşturmak için öncelikle bir <b>Controller</b>  oluşturmamız gerekiyor.
 Bizim <b>Controller </b> klasörümüz gördüğünüz gibi boş controllere sağ tıklayarak 
@@ -96,7 +96,7 @@ DefaultController Olarak bir text alanı geldi bu sondaki  <b>Controller</b> ism
 ![](https://i.ibb.co/7gQz3cR/5.jpg)
 
 Gördüğünüz gibi içerisinde <b>Index Action</b>'u var ve <b>Constructor</b>  <b>View</b> döndürüyor.
-Şimdi <b>Index Action</b>'u  geldi ama bir <b>View</b>'ı yok yani şuanda projeyi derler isek hiç bir şey açılmayacak ve çalışmayacak o yüzden bir adet <b>View</b> boluşturmamız gerekiyor.
+Şimdi <b>Index Action</b>'u geldi ama bir <b>View</b>'ı yok yani şuanda projeyi derler isek hiç bir şey açılmayacak ve çalışmayacak o yüzden bir adet <b>View</b> boluşturmamız gerekiyor.
 
  ![](https://i.ibb.co/Bn3K0pS/6.jpg)
 Action'ın başlangıcına sağ tıklayarak <b>Add View</b>'a tıklıyoruz 
