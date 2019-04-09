@@ -1,25 +1,25 @@
-## QueryString Nedir Ne İşe Yarar ? 
+## QueryString Nedir Ne İşe Yarar? 
 
 Sayfalar arası veri taşıma yollarından en kolayı olan <b>QueryString</b> yöntemi, URL üzerindeki stringler ile verileri taşımaya yarar. İnternette gezerken bir çok sitenin url adresleri garip harf ve sembollerle dolduğu dikkatinizi çekmiştir. İşte bu karakterler sunucu tarafında adrese eklenip sayfayla birlikte hareket eden <b>QueryString</b>'dir
 
 
-## QueryString Genel Neden Kullanılır ?
-<b>QueryString</b>'in kullanım amacı genel olarak 1 sayfada birden fazla duruma göre veri getirmek olarak kullanılır örnek Google da arama yaparken Url'i hiç göz gezdirdiniz mi ?
+## QueryString Genel Neden Kullanılır?
+<b>QueryString</b>'in kullanım amacı genel olarak 1 sayfada birden fazla duruma göre veri getirmek olarak kullanılır örnek Google da arama yaparken Url'i hiç göz gezdirdiniz mi?
 
-<b>Search?q=QueryString</b> gördüğünüz gibi  buradan sonra google arama yerine  yazdığım textide buraya çıkardı
+<b>Search?q=QueryString</b> gördüğünüz gibi  buradan sonra google arama yerine yazdığım texti de buraya çıkardı.
 
 Google arama kısmına girdiğiniz herhangi bir aramanızda o <b>Search?q=</b> den sonraki textide yaptığınız aramaya göre değiştirecek.  Genel olarak <b>Action</b> Parametre olarak burada <b>Google</b>'da q almış yani Parametre olarak <b>q </b> adında bir string değişken tanımlamışlar
 
 ![](https://i.ibb.co/qkHPRpq/1.jpg)
 
-## Peki bu soru işareti nedir ?
+## Peki bu soru işareti nedir?
 
 Soru işareti Parametre olarak tanımladığınız bir değişkenin kullanımında kullanılır.
 ilk olarak Domain Adı daha sonrasında   <b>Controller ve  Action</b> Adı ve sonrasında <b>Action</b>'da  Parametre olarak verdiğiniz değişkenin Adı örneğin Google'un yaptığı Google Search <b>Action</b>ununa q adında bir Parametre vermiş
 
 ![](https://i.ibb.co/W2L4vY3/2.jpg)
 
-gördüğünüz gibi Google'ın kullandığı Action aslında kod olarak böyle ActionResult'tan sonra ki parantezlere () Parametre diyoruz ve Google'da <b>q </b>adında bir <b>string</b> değişken kullanmış.
+gördüğünüz gibi Google'ın kullandığı Action aslında kod olarak böyle ActionResult'tan sonraki parantezlere () Parametre diyoruz ve Google'da <b>q </b>adında bir <b>string</b> değişken kullanmış.
 
 ## Örnek 
 
@@ -52,7 +52,7 @@ Gördüğünüz gibi ekranda hatalı Parametere var urlde şuanda <b>QueryString
 Gördüğünüz gibi Parametre bulundu eşittir den sonra "tht" yazdığımızı anladı.
 
 
-## Birden Fazla Parametre Kullanabilirmiyim ?
+## Birden Fazla Parametre Kullanabilir miyim?
 
 Birden fazla parametre kullanabilirsiniz onun kullanımı da <b> Localhost/Controlleradı/ActionAdı?değişken1&değişken2 </b> şeklinde yazılır.
 
